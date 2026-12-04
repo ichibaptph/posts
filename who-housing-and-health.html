@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>家の寒さは、誰の問題だろう｜見方の下書き</title>
+  <meta name="description" content="WHOのガイドラインから、住まいの条件が健康の格差にどうつながるかを考えます。">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="見方の下書き">
+  <meta property="og:title" content="家の寒さは、誰の問題だろう">
+  <meta property="og:description" content="WHOのガイドラインから、住まいの条件が健康の格差にどうつながるかを考えます。">
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #222221;
+      --secondary: #575753;
+      --rule: #dededb;
+      --illustration: #454542;
+      --paper: #fff;
+      --serif: "Hiragino Mincho ProN", "Yu Mincho", YuMincho, "Noto Serif CJK JP", "Noto Serif JP", serif;
+      --sans: "Hiragino Sans", "Yu Gothic", "Noto Sans CJK JP", "Noto Sans JP", sans-serif;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font: 400 1rem/1.9 var(--sans);
+      overflow-wrap: anywhere;
+    }
+
+    a { color: inherit; text-underline-offset: .35em; }
+    a:focus-visible, summary:focus-visible { outline: 2px solid var(--ink); outline-offset: 5px; }
+
+    .page { width: min(100% - 2 * clamp(1.25rem, 7vw, 6rem), 72rem); margin-inline: auto; }
+
+    .site-header {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: .5rem 2rem;
+      padding-block: 1.8rem 1.35rem;
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .wordmark { font: 600 1.1rem/1.5 var(--serif); letter-spacing: .08em; text-decoration: none; }
+    nav { display: flex; flex-wrap: wrap; gap: .35rem 1.75rem; color: var(--secondary); font-size: .82rem; }
+    nav a { text-decoration: none; }
+    nav a:hover { text-decoration: underline; }
+    .reading { width: min(100% - 2.5rem, 43rem); margin-inline: auto; padding-bottom: 4rem; }
+    .article-header { padding-block: clamp(2.75rem, 8vw, 5.5rem) .85rem; }
+    .view-divider {
+      display: grid;
+      grid-template-columns: auto minmax(0, 1fr) auto;
+      align-items: center;
+      color: var(--illustration);
+    }
+
+    .view-divider svg { display: block; height: clamp(2.25rem, 4.5vw, 2.75rem); }
+    .arrow-tip { width: clamp(1.65rem, 3.1vw, 2.6rem); }
+    .arrow-line { width: 100%; overflow: visible; }
+    .divider-eye { width: clamp(3.6rem, 8vw, 6.25rem); margin-left: clamp(.65rem, 1.6vw, 1.4rem); }
+    .view-divider path { vector-effect: non-scaling-stroke; }
+    .article-meta { margin: 0 0 .85rem; color: var(--secondary); font-size: .82rem; }
+    h1 { font: 500 clamp(1.85rem, 5vw, 3.25rem)/1.45 var(--serif); margin: 0; }
+    .article-body { padding-top: 1.5rem; line-height: 2; }
+    .article-body p { margin: 0 0 1.25rem; }
+    h2 { margin: 2.5rem 0 .9rem; font: 600 clamp(1.15rem, 3vw, 1.45rem)/1.6 var(--serif); }
+    sup { font-size: .72em; line-height: 0; }
+    sup a { padding-inline: .1em; }
+    table { width: 100%; border-collapse: collapse; font-size: .92rem; }
+    caption { text-align: left; font-weight: 600; margin-bottom: .65rem; }
+    th, td { text-align: left; vertical-align: top; padding: .6rem .5rem; border-block: 1px solid var(--rule); }
+    th:first-child { width: 30%; }
+    .table-source, .article-note { color: var(--secondary); padding-top: .55rem; }
+    .article-body ol { padding-left: 1.5rem; }
+    .article-body .article-note { margin-top: 1.5rem; border-top: 1px solid var(--rule); }
+  </style>
+</head>
+<body>
+  <header class="site-header page">
+    <a class="wordmark" href="index.html">見方の下書き</a>
+    <nav aria-label="サイト内メニュー">
+      <a href="index.html#articles">記事一覧</a>
+    </nav>
+  </header>
+  <main class="reading">
+    <article>
+      <header class="article-header">
+        <p class="article-meta">WHOガイドラインの解説 · 環境</p>
+        <h1>家の寒さは、誰の問題だろう</h1>
+      </header>
+      <div class="view-divider" aria-hidden="true">
+        <svg class="arrow-tip" viewBox="0 0 36 52" preserveAspectRatio="none" fill="none" focusable="false">
+          <path d="M16.8 15.7 C13 19.2 7.6 23.1 4.6 26.2
+                   C11.1 26.4 25 25.8 36 26 L36 28.1
+                   C24 28 10.9 28.8 3 28.1 C1.8 28 1.3 27.2 2.2 26.2
+                   C5.1 23.2 11.4 18.3 16.1 15.2 C16.8 14.7 17.4 15.1 16.8 15.7Z"
+                fill="currentColor"/>
+        </svg>
+        <svg class="arrow-line" viewBox="0 0 100 52" preserveAspectRatio="none" fill="none" focusable="false">
+          <path d="M0 26 C14 26.2 22 25.5 36 25.8
+                   C55 26.3 68 25.8 84 26.2 C91 26.4 97 26 99.8 26.6
+                   C100.1 26.7 100.1 27.4 99.8 27.5
+                   C94 27.6 89 28.1 84 27.9 C68 27.6 54 28.9 36 28
+                   C23 27.5 14 28.9 0 28.1Z"
+                fill="currentColor"/>
+        </svg>
+        <svg class="divider-eye" viewBox="242 0 90 52" fill="none" focusable="false">
+          <path d="M247 11 C251 14 254 13 260 13 C277 14 302 24 320 24
+                   C325 24 330 25 330 28 C330 31 323 32 317 34
+                   C288 41 271 46 246 45 C244 45 244 43 246 43
+                   C271 43 283 36 317 31 C322 30 328 29 328 28
+                   C328 27 324 26 320 26 C297 26 276 19 260 16
+                   C254 15 250 16 246 13 C245 12 246 10 247 11Z"
+                fill="currentColor"/>
+          <path d="M273 17 C268 21 266 30 272 37 C273 38 276 37 277 35
+                   C274 32 273 26 276 21 C277 18 275 17 273 17Z"
+                fill="currentColor"/>
+          <path d="M271 31 C277 27 282 24 287 24 C289 27 289 32 284 35"
+                stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </div>
+      <div class="article-body">
+      <p>冬の朝、暖房をつけても台所がなかなか暖まらない。窓や壁を改修すれば、暖かさを保ちやすくなるかもしれない。けれども、工事費を払えるか、借りている家に手を加えられるかによって、選べる対策は変わる。</p>
+      <p>世界保健機関（WHO）の2018年版『住まいと健康のガイドライン』は、こうした住まいの条件を、公衆衛生の課題として捉えている。どんな家に住めるか、そこで暮らす費用を負担できるか。その差が健康の格差につながる、とWHOは指摘する。<sup><a href="#ref-1" aria-label="参考文献1">1</a></sup></p>
+      <h2 id="住まいの条件は誰にとって厳しいか">住まいの条件は、誰にとって厳しいか</h2>
+      <p>WHOによると、所得の低い人は、国の所得水準にかかわらず、健康上のリスクにさらされやすい住まいに暮らす傾向がある。たとえば、ガイドラインが引用したカンボジアのデータでは、トイレ設備が利用できる世帯は、所得が下位20％の層で29％、上位20％の層で79％だった（p. 10）。これはガイドラインが紹介した当時の調査例だ。<sup><a href="#ref-1" aria-label="参考文献1">1</a></sup></p>
+      <p>住まいの格差には、所得以外も関わる。WHOは、一部の国では先住民族や少数派の人々、ひとり親世帯、障害のある人などが、暮らしに適さない住まいに住む可能性が高いと報告している。障害のある人が住宅を探す際の差別や、所得に比べて住居費が高くなりやすいことにも触れている（pp. 10–11, 66）。<sup><a href="#ref-1" aria-label="参考文献1">1</a></sup></p>
+      <p>住居費が家計を圧迫すると、食費や光熱費、医療費を削らざるを得ないことがある。逆に、健康を損ねると治療費がかかり、働いて収入を得ることも難しくなりうる。WHOは、住まいと健康の問題がこのように互いを悪化させうると説明している（p. 11）。<sup><a href="#ref-1" aria-label="参考文献1">1</a></sup></p>
+      <h2 id="18を目安にした先で何が必要になるか">18℃を目安にした先で、何が必要になるか</h2>
+      <p>WHOは、温帯やそれより寒い地域で、寒い季節に一般の人々の健康を守る室温の目安として18℃を示した。健康への影響が出始める温度には不確かさがあり、高齢者や子ども、持病のある人には、より高い室温が必要な場合もある。寒い季節のある地域では、新築住宅と既存住宅の断熱を条件付きで勧め、適切な換気も考慮するよう求めている（p. 34）。<sup><a href="#ref-1" aria-label="参考文献1">1</a></sup></p>
+      <p>ここでWHOが注意を促すのは、改修の費用を誰が負担するかだ。低所得の世帯は寒い家に住むことが多く、断熱対策から得られる恩恵も大きいと考えられる。その一方、費用を住む人や所有者が負担する仕組みでは、工事費を賄いにくい。改修後の住宅にも低所得の人が住み続けられるよう、公的な支援などを考えなければ、断熱の改善がかえって格差を広げうるとWHOは指摘する（p. 39）。<sup><a href="#ref-1" aria-label="参考文献1">1</a></sup></p>
+      <h2 id="住まいを改善したとき誰に届くか">住まいを改善したとき、誰に届くか</h2>
+      <table aria-describedby="table-source">
+      <caption>表1｜WHOが新たに勧告した住まいの課題</caption>
+      <thead>
+      <tr class="header">
+      <th scope="col">課題</th>
+      <th scope="col">勧告の要点</th>
+      </tr>
+      </thead>
+      <tbody>
+      <tr class="odd">
+      <td>過密な居住</td>
+      <td>住む人数に対して空間が不足する状態を予防し、減らす。</td>
+      </tr>
+      <tr class="even">
+      <td>冬の室温と断熱</td>
+      <td>健康を守れる室温を確保する。寒い季節のある地域の断熱は条件付きで勧める。</td>
+      </tr>
+      <tr class="odd">
+      <td>夏の室温</td>
+      <td>高い外気温にさらされる人々を屋内の過度な暑さから守る対策を、条件付きで勧める。</td>
+      </tr>
+      <tr class="even">
+      <td>家の中のけが</td>
+      <td>煙を検知する警報器や階段の安全柵などを備え、けがにつながる危険を減らす。</td>
+      </tr>
+      <tr class="odd">
+      <td>住まいの使いやすさ</td>
+      <td>高齢化などを見通し、体の機能に制約がある人も暮らせる住宅を十分に確保する。</td>
+      </tr>
+      </tbody>
+      </table>
+      <p class="table-source" id="table-source"><small>文献<sup><a href="#ref-1" aria-label="参考文献1">1</a></sup>、p. xvii、Table 1をもとに要約。ページ番号は原資料の冊子表記。</small></p>
+      <p>格差への目配りは、断熱以外にも及ぶ。住まいが手狭な世帯に広い住宅を用意しても、転居先が遠ければ、身近な人に子どもを預けたり、仕事や学校に通ったりすることが難しくなるかもしれない。WHOは、過密を解消する際に、転居先の費用と、暮らしを支えてきた人や場所とのつながりも考慮するよう求めている（p. 29）。<sup><a href="#ref-1" aria-label="参考文献1">1</a></sup></p>
+      <p>けがの危険を減らすため、傷みがひどく改修できない住宅を取り壊す場合もある。WHOはその際、低所得の人が入居できる住宅をあわせて用意する必要が生じうると指摘する（p. 63）。<sup><a href="#ref-1" aria-label="参考文献1">1</a></sup></p>
+      <p>夏も、冷房や日よけ、換気などで室内の暑さを和らげられる住まいに、誰もが住めるわけではない。WHOは、こうした設備や条件にアクセスしにくい低所得層について、暑さによる健康リスクを指摘している。室内の暑さを抑えることで病気や死亡が減るかを直接調べた根拠は、勧告の説明では「低い〜非常に低い」と評価されている（pp. 45, 47–48）。<sup><a href="#ref-1" aria-label="参考文献1">1</a></sup></p>
+      <h2 id="暖かく暮らすために何が障壁になっているか">暖かく暮らすために、何が障壁になっているか</h2>
+      <p>たとえば、同じくらい寒い家に暮らす二人がいるとしよう。一人は工事費を工面できても、借りている家の改修を自分では決められない。もう一人は改修を決められても、その費用を払えない。公衆衛生の取り組みとして室温を測るなら、その数字と一緒に「暖かく暮らすために、何が障壁になっているか」も尋ねてみたい。そうすれば、どんな支援が必要かを、暮らしの条件から考えられる。</p>
+      <h2 id="参考文献">参考文献</h2>
+      <ol type="1">
+      <li id="ref-1">World Health Organization. <em>WHO Housing and Health Guidelines</em> (World Health Organization, 2018). <a href="https://www.who.int/publications/i/item/9789241550376">WHO原文</a></li>
+      </ol>
+      <p class="article-note"><small>本記事はChatGPTを用いて作成しています。</small></p>
+      </div>
+    </article>
+  </main>
+</body>
+</html>
