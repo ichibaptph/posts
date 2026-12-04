@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>暑さに関連する死亡、人為的な温暖化でどれだけ増えた？｜見方の下書き</title>
+  <meta name="description" content="欧州854都市の研究から、人為的な温暖化が暑さに関連する死亡に与えた影響と、年齢・地域による差を読み解きます。">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="見方の下書き">
+  <meta property="og:title" content="暑さに関連する死亡、人為的な温暖化でどれだけ増えた？">
+  <meta property="og:description" content="欧州854都市の研究から、人為的な温暖化が暑さに関連する死亡に与えた影響と、年齢・地域による差を読み解きます。">
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #222221;
+      --secondary: #575753;
+      --rule: #dededb;
+      --illustration: #454542;
+      --paper: #fff;
+      --serif: "Hiragino Mincho ProN", "Yu Mincho", YuMincho, "Noto Serif CJK JP", "Noto Serif JP", serif;
+      --sans: "Hiragino Sans", "Yu Gothic", "Noto Sans CJK JP", "Noto Sans JP", sans-serif;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font: 400 1rem/1.9 var(--sans);
+      overflow-wrap: anywhere;
+    }
+
+    a { color: inherit; text-underline-offset: .35em; }
+    a:focus-visible, summary:focus-visible { outline: 2px solid var(--ink); outline-offset: 5px; }
+
+    .page { width: min(100% - 2 * clamp(1.25rem, 7vw, 6rem), 72rem); margin-inline: auto; }
+
+    .site-header {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: .5rem 2rem;
+      padding-block: 1.8rem 1.35rem;
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .wordmark { font: 600 1.1rem/1.5 var(--serif); letter-spacing: .08em; text-decoration: none; }
+    nav { display: flex; flex-wrap: wrap; gap: .35rem 1.75rem; color: var(--secondary); font-size: .82rem; }
+    nav a { text-decoration: none; }
+    nav a:hover { text-decoration: underline; }
+    .reading { width: min(100% - 2.5rem, 43rem); margin-inline: auto; padding-bottom: 4rem; }
+    .article-header { padding-block: clamp(2.75rem, 8vw, 5.5rem) .85rem; }
+    .view-divider {
+      display: grid;
+      grid-template-columns: auto minmax(0, 1fr) auto;
+      align-items: center;
+      color: var(--illustration);
+    }
+
+    .view-divider svg { display: block; height: clamp(2.25rem, 4.5vw, 2.75rem); }
+    .arrow-tip { width: clamp(1.65rem, 3.1vw, 2.6rem); }
+    .arrow-line { width: 100%; overflow: visible; }
+    .divider-eye { width: clamp(3.6rem, 8vw, 6.25rem); margin-left: clamp(.65rem, 1.6vw, 1.4rem); }
+    .view-divider path { vector-effect: non-scaling-stroke; }
+    .article-meta { margin: 0 0 .85rem; color: var(--secondary); font-size: .82rem; }
+    h1 { font: 500 clamp(1.85rem, 5vw, 3.25rem)/1.45 var(--serif); margin: 0; }
+    .article-body { padding-top: 1.5rem; line-height: 2; }
+    .article-body p { margin: 0 0 1.25rem; }
+    h2 { margin: 2.5rem 0 .9rem; font: 600 clamp(1.15rem, 3vw, 1.45rem)/1.6 var(--serif); }
+    sup { font-size: .72em; line-height: 0; }
+    sup a { padding-inline: .1em; }
+    table { width: 100%; border-collapse: collapse; font-size: .92rem; }
+    .article-figure { margin: 1.75rem 0; }
+    .article-figure img { display: block; width: min(100%, 27rem); height: auto; margin-inline: auto; }
+    .article-figure figcaption { margin-top: .8rem; color: var(--secondary); font-size: .88rem; }
+    .article-figure figcaption > * { display: block; }
+    caption { text-align: left; font-weight: 600; margin-bottom: .65rem; }
+    th, td { text-align: left; vertical-align: top; padding: .6rem .5rem; border-block: 1px solid var(--rule); }
+    th:first-child { width: 30%; }
+    .table-source, .article-note { color: var(--secondary); padding-top: .55rem; }
+    .article-body ol { padding-left: 1.5rem; }
+    .article-body .article-note { margin-top: 1.5rem; border-top: 1px solid var(--rule); }
+  </style>
+</head>
+<body>
+  <header class="site-header page">
+    <a class="wordmark" href="index.html">見方の下書き</a>
+    <nav aria-label="サイト内メニュー">
+      <a href="index.html#articles">記事一覧</a>
+    </nav>
+  </header>
+  <main class="reading">
+    <article>
+      <header class="article-header">
+        <p class="article-meta">論文の解説 · 環境</p>
+        <h1>暑さに関連する死亡、人為的な温暖化でどれだけ増えた？</h1>
+      </header>
+      <div class="view-divider" aria-hidden="true">
+        <svg class="arrow-tip" viewBox="0 0 36 52" preserveAspectRatio="none" fill="none" focusable="false">
+          <path d="M16.8 15.7 C13 19.2 7.6 23.1 4.6 26.2
+                   C11.1 26.4 25 25.8 36 26 L36 28.1
+                   C24 28 10.9 28.8 3 28.1 C1.8 28 1.3 27.2 2.2 26.2
+                   C5.1 23.2 11.4 18.3 16.1 15.2 C16.8 14.7 17.4 15.1 16.8 15.7Z"
+                fill="currentColor"/>
+        </svg>
+        <svg class="arrow-line" viewBox="0 0 100 52" preserveAspectRatio="none" fill="none" focusable="false">
+          <path d="M0 26 C14 26.2 22 25.5 36 25.8
+                   C55 26.3 68 25.8 84 26.2 C91 26.4 97 26 99.8 26.6
+                   C100.1 26.7 100.1 27.4 99.8 27.5
+                   C94 27.6 89 28.1 84 27.9 C68 27.6 54 28.9 36 28
+                   C23 27.5 14 28.9 0 28.1Z"
+                fill="currentColor"/>
+        </svg>
+        <svg class="divider-eye" viewBox="242 0 90 52" fill="none" focusable="false">
+          <path d="M247 11 C251 14 254 13 260 13 C277 14 302 24 320 24
+                   C325 24 330 25 330 28 C330 31 323 32 317 34
+                   C288 41 271 46 246 45 C244 45 244 43 246 43
+                   C271 43 283 36 317 31 C322 30 328 29 328 28
+                   C328 27 324 26 320 26 C297 26 276 19 260 16
+                   C254 15 250 16 246 13 C245 12 246 10 247 11Z"
+                fill="currentColor"/>
+          <path d="M273 17 C268 21 266 30 272 37 C273 38 276 37 277 35
+                   C274 32 273 26 276 21 C277 18 275 17 273 17Z"
+                fill="currentColor"/>
+          <path d="M271 31 C277 27 282 24 287 24 C289 27 289 32 284 35"
+                stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </div>
+      <div class="article-body">
+      <p>暑さで亡くなる人が増えているとき、そのうちどれだけが、人間の活動による温暖化で増えたと考えられるのだろう。Barnesらは、欧州30か国の854都市を対象に、2000年から2025年までの夏（6〜8月）について、この問いを調べた。<sup><a href="#ref-1" aria-label="参考文献1">1</a></sup></p>
+      <h2 id="同じ夏を二つの気温で比べる">同じ夏を、二つの気温で比べる</h2>
+      <p>研究チームは、実際の気候を再現した日ごとの気温と、人間の活動による温暖化がなかった場合の気温を用意した。後者は、気候モデルなどを使って、人為的な温暖化の分を差し引いた仮想の気温だ。都市と年齢層ごとに、過去のデータから求めた気温と死亡の関係をそれぞれに当てはめ、二つの条件で暑さに関連する死亡がどれだけ見込まれるかを比べた。その差が、温暖化によって増えたと推計される人数になる。<sup><a href="#ref-1" aria-label="参考文献1">1</a></sup></p>
+      <p>26年間に対象都市で暑さに関連して亡くなったと推計されたのは約43万人。そのうち約23万人、割合にして55％が人為的な温暖化に起因すると推計された。この割合は2000年の39％から2025年には68％に上昇した。研究が数えているのは、気温と死亡の関係から見積もった集団全体への影響だ。一人ひとりの死因を判定した数字とは意味が異なる。<sup><a href="#ref-1" aria-label="参考文献1">1</a></sup></p>
+      <figure class="article-figure">
+        <img src="assets/barnes-2026-fig-3c.png" width="705" height="660" alt="2000年から2025年にかけて、年ごとの変動を伴いながら、割合の推計中央値が39％から68％に上昇した。">
+        <figcaption>
+          <strong>図1｜暑さに関連する推計死亡のうち、人為的な温暖化に起因する割合</strong>
+          <span>赤い線はその年の推計の中央値、薄い帯は95％の不確かさの範囲。縦軸の0.6は60％を表す。</span>
+          <small>文献<sup><a href="#ref-1" aria-label="参考文献1">1</a></sup>、p. 1571、Fig. 3c。Barnesらの原図のパネルcを切り出して掲載。<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>。</small>
+        </figcaption>
+      </figure>
+      <p>年間の推計死亡数が最も多かったのは2022年、次いで2003年だった。2003年のように死亡数の多い夏が、近年はより頻繁に現れている。年ごとの死者数にはばらつきがある一方、温暖化に起因すると推計された割合は、期間を通じて上昇した。<sup><a href="#ref-1" aria-label="参考文献1">1</a></sup></p>
+      <p>55％は推計値の中央値だ。論文が示した95％の経験的な不確かさの区間は44〜63％で、半分を下回る値も含まれる。人口や死亡率を年ごとに変えて計算し直しても、温暖化に起因する割合は大きく変わらなかった。一方、近年の死亡数そのものは、主な分析が少なめに見積もっている可能性がある。論文の区間には、人口データや都市の境界の定め方など、すべての不確かさが織り込まれているわけではない。<sup><a href="#ref-1" aria-label="参考文献1">1</a></sup></p>
+      <h2 id="負担には年齢と地域で差がある">負担には、年齢と地域で差がある</h2>
+      <p>推計された死亡は高齢層に集中した。85歳以上で暑さに関連する死亡は約16万6千人で、そのうち約9万6千人が人為的な温暖化に起因すると推計された。著者らは、その背景として、もともとの死亡率の高さ、持病の多さ、体温調節機能の低下などが重なる可能性を挙げている。<sup><a href="#ref-1" aria-label="参考文献1">1</a></sup></p>
+      <table aria-describedby="table-source">
+      <caption>表1｜年齢別に見た、暑さに関連する推計死亡数</caption>
+      <thead>
+      <tr class="header">
+      <th scope="col">年齢</th>
+      <th scope="col" style="text-align: right;">暑さに関連する死亡</th>
+      <th scope="col" style="text-align: right;">うち人為的な温暖化に起因する死亡</th>
+      </tr>
+      </thead>
+      <tbody>
+      <tr class="odd">
+      <td>20〜44歳</td>
+      <td style="text-align: right;">12,116人</td>
+      <td style="text-align: right;">4,321人</td>
+      </tr>
+      <tr class="even">
+      <td>45〜64歳</td>
+      <td style="text-align: right;">58,970人</td>
+      <td style="text-align: right;">28,056人</td>
+      </tr>
+      <tr class="odd">
+      <td>65〜74歳</td>
+      <td style="text-align: right;">68,881人</td>
+      <td style="text-align: right;">36,607人</td>
+      </tr>
+      <tr class="even">
+      <td>75〜84歳</td>
+      <td style="text-align: right;">123,455人</td>
+      <td style="text-align: right;">68,562人</td>
+      </tr>
+      <tr class="odd">
+      <td>85歳以上</td>
+      <td style="text-align: right;">165,992人</td>
+      <td style="text-align: right;">95,583人</td>
+      </tr>
+      <tr class="even">
+      <td>全体</td>
+      <td style="text-align: right;">430,365人</td>
+      <td style="text-align: right;">233,626人</td>
+      </tr>
+      </tbody>
+      </table>
+      <p class="table-source" id="table-source"><small>文献<sup><a href="#ref-1" aria-label="参考文献1">1</a></sup>、p. 1568、Table 1より。2000〜2025年の夏の推計中央値。全体と各年齢層はそれぞれ中央値を示すため、足し算は一致しない。</small></p>
+      <p>地域差もあった。人口の年齢構成を揃えて比べても、暑さに関連する死亡率の推計値は欧州の南部・南東部で高い傾向があった。一方で、暑さによる死亡のうち温暖化が占める<strong>割合</strong>と、住民あたりの死亡の<strong>多さ</strong>は別の指標だ。たとえば、対象となったアイルランドの都市では、温暖化に起因する割合の推計値は高かったが、不確かさも大きかった。住民あたりの死亡率の推計値は、対象となったクロアチアの都市より低かった。これらは調査対象の都市についての比較で、国全体の順位を示すものではない。<sup><a href="#ref-1" aria-label="参考文献1">1</a></sup></p>
+      <h2 id="都市の平均では見えない格差">都市の平均では見えない格差</h2>
+      <p>研究で使ったのは、都市ごとに平均した屋外の日平均気温だ。同じ都市でも、緑の多さ、住まいの造り、冷房の利用しやすさなどによって、実際に経験する暑さは変わる。著者らは、今回の分析ではこうした市内の違いや、所得などの社会経済的な条件による差を捉えられないと明記している。また、暑さと死亡の関係は期間を通して一定と仮定しているため、住宅や保健対策の変化に伴って、人々の暑さへの弱さがどう変わったかまでは追えない。<sup><a href="#ref-1" aria-label="参考文献1">1</a></sup></p>
+      <h2 id="暑さから逃れられる場所は誰に届くか">暑さから逃れられる場所は、誰に届くか</h2>
+      <p>公衆衛生の対策を考えるとき、都市全体で暑さの負担が大きくなっているという推計は出発点になる。そこからもう一歩、暑い夜に室温が下がらない家で暮らす人や、涼しい場所まで自力で移動しづらい人が、どこにいるのかを知りたい。都市の平均に加えて、住まいや移動の条件を地域で確かめると、対策が届きにくい場所が見えてくるかもしれない。</p>
+      <h2 id="参考文献">参考文献</h2>
+      <ol type="1">
+      <li id="ref-1">Barnes, C. et al. Heat-related urban mortality attributable to human-induced climate change in Europe from 2000 to 2025. <em>Nat. Health</em> <strong>1</strong>, 1567–1577 (2026). <a href="https://doi.org/10.1038/s44360-026-00209-8">https://doi.org/10.1038/s44360-026-00209-8</a></li>
+      </ol>
+      <p class="article-note"><small>本記事はChatGPTを用いて作成しています。</small></p>
+      </div>
+    </article>
+  </main>
+</body>
+</html>
