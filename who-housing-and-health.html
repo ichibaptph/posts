@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>家の寒さは、誰の問題だろう｜見方の下書き</title>
+  <title data-en="Whose problem is a cold home? | Perspectives in Progress">家の寒さは、誰の問題だろう｜見方の下書き</title>
   <meta name="description" content="WHOのガイドラインから、住まいの条件が健康の格差にどうつながるかを考えます。">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="見方の下書き">
@@ -100,25 +100,35 @@
     }
     .reading-mode button[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: var(--paper); }
     .reading-mode button:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
-    #detailed-reading > :first-child { margin-top: 0; }
-    #detailed-reading h3 { margin: 1.5rem 0 .55rem; font-size: 1rem; }
-    #detailed-reading ul { padding-inline-start: 1.4rem; }
-    #detailed-reading li + li { margin-top: .7rem; }
+    .detailed-reading > :first-child { margin-top: 0; }
+    .detailed-reading h3 { margin: 1.5rem 0 .55rem; font-size: 1rem; }
+    .detailed-reading ul { padding-inline-start: 1.4rem; }
+    .detailed-reading li + li { margin-top: .7rem; }
     .article-references { padding-top: 0; }
+    .language-picker {
+      margin: 0;
+      padding: 0;
+      border-bottom: 0;
+    }
+    .language-picker button { padding: .35rem .65rem; }
   </style>
 </head>
 <body>
   <header class="site-header page">
-    <a class="wordmark" href="index.html">見方の下書き</a>
-    <nav aria-label="サイト内メニュー">
-      <a href="index.html#articles">記事一覧</a>
+    <a class="wordmark" href="index.html" data-list-link data-en="Perspectives in Progress">見方の下書き</a>
+    <nav aria-label="サイト内メニュー" data-en-label="Site navigation">
+      <a href="index.html#articles" data-list-link data-en="Articles">記事一覧</a>
     </nav>
+    <div class="language-picker reading-mode" role="group" aria-label="表示言語" data-en-label="Language" hidden>
+      <button type="button" data-language="ja" lang="ja" aria-label="JP 日本語" aria-pressed="true">JP</button>
+      <button type="button" data-language="en" lang="en" aria-label="EN English" aria-pressed="false">EN</button>
+    </div>
   </header>
   <main class="reading">
     <article>
       <header class="article-header">
-        <p class="article-meta">WHOガイドラインの解説 · 環境</p>
-        <h1>家の寒さは、誰の問題だろう</h1>
+        <p class="article-meta" data-en="WHO guideline · Environment">WHOガイドラインの解説 · 環境</p>
+        <h1 data-en="Whose problem is a cold home?">家の寒さは、誰の問題だろう</h1>
       </header>
       <div class="view-divider" aria-hidden="true">
         <svg class="arrow-tip" viewBox="0 0 36 52" preserveAspectRatio="none" fill="none" focusable="false">
@@ -151,11 +161,11 @@
                 stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
         </svg>
       </div>
-      <div class="reading-mode" role="group" aria-label="記事の読み方" hidden>
-        <button type="button" aria-controls="plain-reading" aria-pressed="true">読みもの</button>
-        <button type="button" aria-controls="detailed-reading" aria-pressed="false">詳しく</button>
+      <div class="reading-mode" role="group" aria-label="記事の読み方" data-en-label="Reading mode" hidden>
+        <button type="button" aria-controls="plain-reading" aria-pressed="true" data-en="Overview">読みもの</button>
+        <button type="button" aria-controls="detailed-reading" aria-pressed="false" data-en="In depth">詳しく</button>
       </div>
-      <section class="article-body" id="plain-reading" aria-label="読みもの">
+      <section class="article-body" id="plain-reading" lang="ja" aria-label="読みもの">
         <p>冬の朝、暖房をつけても台所がなかなか暖まらない。窓や壁を改修すれば、暖かさを保ちやすくなるかもしれない。けれども、工事費を払えるか、借りている家に手を加えられるかによって、選べる対策は変わる。</p>
         <p>世界保健機関（WHO）の2018年版『住まいと健康のガイドライン』は、こうした住まいの条件を、公衆衛生の課題として捉えている。どんな家に住めるか、そこで暮らす費用を負担できるか。その差が健康の格差につながる、とWHOは指摘する。<sup><a href="#ref-1" aria-label="参考文献1">1</a></sup></p>
         <h2 id="住まいの条件は誰にとって厳しいか">住まいの条件は、誰にとって厳しいか</h2>
@@ -204,7 +214,7 @@
         <h2 id="暖かく暮らすために何が障壁になっているか">暖かく暮らすために、何が障壁になっているか</h2>
         <p>たとえば、同じくらい寒い家に暮らす二人がいるとしよう。一人は工事費を工面できても、借りている家の改修を自分では決められない。もう一人は改修を決められても、その費用を払えない。公衆衛生の取り組みとして室温を測るなら、その数字と一緒に「暖かく暮らすために、何が障壁になっているか」も尋ねてみたい。そうすれば、どんな支援が必要かを、暮らしの条件から考えられる。</p>
       </section>
-      <section class="article-body" id="detailed-reading" aria-label="詳しく">
+      <section class="article-body detailed-reading" id="detailed-reading" lang="ja" aria-label="詳しく">
         <h2 id="資料の概要">資料の概要</h2>
         <p><strong>原題</strong>　<em>WHO Housing and Health Guidelines</em><br />
         <strong>発行元・発行年</strong>　世界保健機関（WHO）、2018年。<br />
@@ -283,33 +293,206 @@
         <p>このガイドラインは、一つひとつの健康リスクへの勧告を示すとともに、住宅、建築、公衆衛生などの分野が、地域の条件に合わせて実施するための材料を提供する。施策を検討する際には、どんな健康上の利益が見込めるか、対策をとりやすいのは誰か、費用や転居の負担が誰にかかるかを合わせて見ることが求められる（pp. 109–118）。<sup><a href="#ref-1" aria-label="参考文献1">1</a></sup></p>
         <p>室温を測る取り組みを例にすると、数値と一緒に、暖房を使い続けられるか、改修を誰が決められるかも聞ける。寒い部屋を見つけるところから、暮らす人が実際に使える支援を考えるところまでを、同じ取り組みの中に置くという視点だ。</p>
       </section>
+      <section class="article-body" id="en-plain-reading" lang="en" aria-label="Overview" hidden>
+        <p>On a winter morning, the kitchen can stay cold even after the heating goes on. Improving the windows or insulating the walls might keep it warmer. Which options are possible depends on whether the household can afford the work and who can make changes to the property.</p>
+        <p>The World Health Organization's 2018 <em>Housing and Health Guidelines</em> treats conditions like these as public health issues. The WHO describes how differences in the homes people can access and the costs they must pay can contribute to health inequalities.<sup><a href="#ref-1" aria-label="Reference 1">1</a></sup></p>
+        <h2 id="en-plain-who-faces-the-most-difficult-housing-conditions">Who faces the most difficult housing conditions?</h2>
+        <p>The WHO reports that people on lower incomes are more likely to live in housing that exposes them to health risks, across countries at different income levels. In the Cambodian data cited by the guidelines, 29% of households in the lowest income fifth had access to toilet facilities, compared with 79% in the highest fifth. These figures are a historical example from the data cited in the guidelines (p. 10).<sup><a href="#ref-1" aria-label="Reference 1">1</a></sup></p>
+        <p>Income is one factor. The WHO notes that, in some countries, Indigenous and minority populations, single-parent families and people with disabilities are among those more likely to live in unsuitable housing. People with functional impairments can face discrimination when looking for a home and higher housing costs relative to their income (pp. 10–11, 66).<sup><a href="#ref-1" aria-label="Reference 1">1</a></sup></p>
+        <p>When housing costs stretch a household budget, families may have to cut back on food, energy or medical care. Poor health can in turn raise medical costs and make it harder to earn a living. The WHO explains how housing and health problems can reinforce one another (p. 11).<sup><a href="#ref-1" aria-label="Reference 1">1</a></sup></p>
+        <h2 id="en-plain-what-does-it-take-to-reach-18c">What does it take to reach 18°C?</h2>
+        <p>The WHO proposes 18°C as a minimum indoor temperature for protecting the health of the general population during cold seasons in temperate or colder climates. Evidence does not establish exactly where adverse health effects begin. Some older people, children and people with chronic conditions may need warmer rooms. In regions with a cold season, the WHO conditionally recommends insulating new and existing homes and calls for adequate ventilation (p. 34).<sup><a href="#ref-1" aria-label="Reference 1">1</a></sup></p>
+        <p>The potential benefits of insulation may be large for low-income households, which are more likely to live in cold homes. Paying for the work can be difficult when the cost falls on residents or owners. The WHO notes that insulation improvements could widen inequalities if lower-income households cannot afford to live in the improved homes, and discusses public support as one way to address this (p. 39).<sup><a href="#ref-1" aria-label="Reference 1">1</a></sup></p>
+        <h2 id="en-plain-who-benefits-when-housing-improves">Who benefits when housing improves?</h2>
+        <table aria-describedby="en-plain-table-source">
+        <caption>Table 1. Housing issues addressed by the new WHO recommendations</caption>
+        <thead>
+        <tr class="header">
+        <th scope="col">Issue</th>
+        <th scope="col">Main recommendation</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr class="odd">
+        <td>Household crowding</td>
+        <td>Prevent and reduce overcrowding.</td>
+        </tr>
+        <tr class="even">
+        <td>Cold homes and insulation</td>
+        <td>Maintain a temperature that protects health. The insulation recommendation for regions with a cold season is conditional.</td>
+        </tr>
+        <tr class="odd">
+        <td>Indoor heat</td>
+        <td>Protect people exposed to high outdoor temperatures from excessive heat indoors. This is a conditional recommendation.</td>
+        </tr>
+        <tr class="even">
+        <td>Injuries at home</td>
+        <td>Install safety devices such as smoke alarms or stair gates and reduce injury hazards.</td>
+        </tr>
+        <tr class="odd">
+        <td>Accessible housing</td>
+        <td>Ensure sufficient accessible housing for people with functional impairments, taking account of population ageing.</td>
+        </tr>
+        </tbody>
+        </table>
+        <p class="table-source" id="en-plain-table-source"><small>Summarized from ref.<sup><a href="#ref-1" aria-label="Reference 1">1</a></sup>, Table 1, p. xvii. The page number follows the printed document.</small></p>
+        <p>A family offered more space to relieve overcrowding may also face a longer trip to work or school and lose access to someone who helped with childcare. The WHO calls for taking account of the affordability of replacement housing and the social ties that sustain daily life (p. 29). Where badly deteriorated housing has to be demolished to reduce injury risks, replacement homes that low-income residents can afford may be needed (p. 63).<sup><a href="#ref-1" aria-label="Reference 1">1</a></sup></p>
+        <p>In summer, residents vary in their access to cooling, shade and ventilation. The guidelines highlight heat-related health risks for low-income groups with limited access to these protections. The WHO rated the direct evidence that lowering high indoor temperatures reduces illness and deaths as low to very low in its reasoning for the recommendation (pp. 45, 47–48).<sup><a href="#ref-1" aria-label="Reference 1">1</a></sup></p>
+        <h2 id="en-plain-what-is-getting-in-the-way-of-a-warmer-home">What is getting in the way of a warmer home?</h2>
+        <p>Imagine two people living in equally cold homes. One can pay for the work but needs permission to alter a rented property. The other can authorize the work but cannot pay for it. When measuring indoor temperatures as part of a public health effort, it may help to ask what is making it hard for each household to stay warm. The answer can help shape support people can use.</p>
+      </section>
+      <section class="article-body detailed-reading" id="en-detail-reading" lang="en" aria-label="In depth" hidden>
+        <h2 id="en-detail-about-the-guidelines">About the guidelines</h2>
+        <p><strong>Original title</strong> — <em>WHO Housing and Health Guidelines</em><br />
+        <strong>Publisher and year</strong> — World Health Organization (WHO), 2018.<br />
+        <strong>Main audience</strong> — Authorities responsible for housing policy and building regulation. The guidelines also address people working in design, construction, housing provision, public health and social services (pp. 6–8).<sup><a href="#ref-1" aria-label="Reference 1">1</a></sup></p>
+        <h2 id="en-detail-how-the-guidelines-came-about">How the guidelines came about</h2>
+        <h3 id="en-detail-what-earlier-who-guidance-covered">What earlier WHO guidance covered</h3>
+        <p>Before 2018, the WHO had already issued indoor air guidance on dampness and mould in 2009, selected pollutants in 2010 and household fuel combustion in 2014. Guidance on drinking water and sanitation was also available. The introduction to the 2018 guidelines explains that comprehensive international guidance covering a wide range of housing-related health risks in a coordinated way was still lacking (pp. 6–7, 76–77, 89).<sup><a href="#ref-1" aria-label="Reference 1">1</a></sup></p>
+        <p>The 2018 guidelines introduced recommendations on crowding, cold and insulation, indoor heat, injury hazards and accessibility. Chapter 8 also brought together existing WHO guidance on water, air, tobacco smoke, noise, asbestos, lead and radon. A renovation can affect several risks at once. Insulating a home, for example, also calls for attention to ventilation. Considering these issues together was one of the document's aims (pp. 6–7, 39–40, 75–107).<sup><a href="#ref-1" aria-label="Reference 1">1</a></sup></p>
+        <h3 id="en-detail-how-the-recommendations-were-developed">How the recommendations were developed</h3>
+        <ul>
+        <li><strong>2015.</strong> Literature searches were carried out. The guideline development group began formulating draft recommendations at a meeting in July. Those recommendations formed the basis for drafting the chapters.</li>
+        <li><strong>2018.</strong> The literature searches were updated, and the group met again in May. The WHO says it needed time to assess the overall evidence, update the systematic reviews and draft the guidance. External reviewers commented on the drafts, and further revisions and review took place in June before publication later in 2018 (pp. 15–20).<sup><a href="#ref-1" aria-label="Reference 1">1</a></sup></li>
+        </ul>
+        <h2 id="en-detail-how-the-evidence-was-assessed">How the evidence was assessed</h2>
+        <p>The guideline development group agreed which health outcomes to prioritize and set the scope and eligibility criteria for six systematic reviews. For a measure such as installing insulation or safety equipment, studies compared homes with and without the intervention where possible. For questions about exposure to cold or crowding, observational studies of people living in different conditions were also important (pp. 15–17).<sup><a href="#ref-1" aria-label="Reference 1">1</a></sup></p>
+        <p>The WHO used <strong>GRADE</strong> to assess certainty in the evidence for each health outcome. The reviewers considered issues such as risk of bias, inconsistency, whether findings applied to the populations and settings of interest, and how precise the estimates were. They rated the evidence as high, moderate, low or very low certainty (pp. 16–17).<sup><a href="#ref-1" aria-label="Reference 1">1</a></sup></p>
+        <p>The group also considered benefits and harms, costs, feasibility, equity and how acceptable the measures might be to those affected. It made recommendations that were either strong or conditional. <strong>Certainty describes how much confidence there is in an estimate. Recommendation strength describes how strongly the WHO advises taking action.</strong> The guidance on maintaining a warm indoor temperature and the guidance on insulation differ in strength, even though they appear in the same chapter (pp. 17–19, 34).<sup><a href="#ref-1" aria-label="Reference 1">1</a></sup></p>
+        <h2 id="en-detail-how-to-read-the-main-recommendations">How to read the main recommendations</h2>
+        <table aria-describedby="en-detail-table-source">
+        <caption>Table 1. New recommendations and their strength in the 2018 guidelines</caption>
+        <thead>
+        <tr class="header">
+        <th scope="col">Issue</th>
+        <th scope="col">Main recommendation</th>
+        <th scope="col">Strength</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr class="odd">
+        <td>Household crowding</td>
+        <td>Develop and implement strategies to prevent and reduce crowding.</td>
+        <td>Strong</td>
+        </tr>
+        <tr class="even">
+        <td>Cold indoor temperatures</td>
+        <td>Maintain indoor temperatures high enough to protect residents from the harmful effects of cold.</td>
+        <td>Strong</td>
+        </tr>
+        <tr class="odd">
+        <td>Insulation</td>
+        <td>Install safe, efficient insulation in new and existing homes in regions with a cold season.</td>
+        <td>Conditional</td>
+        </tr>
+        <tr class="even">
+        <td>Indoor heat</td>
+        <td>Protect people exposed to high outdoor temperatures from excessive heat indoors.</td>
+        <td>Conditional</td>
+        </tr>
+        <tr class="odd">
+        <td>Injuries at home</td>
+        <td>Install safety devices and reduce hazards that can lead to unintentional injury.</td>
+        <td>Strong</td>
+        </tr>
+        <tr class="even">
+        <td>Housing accessibility</td>
+        <td>Ensure sufficient accessible housing for people with functional impairments, taking future needs into account.</td>
+        <td>Strong</td>
+        </tr>
+        </tbody>
+        </table>
+        <p class="table-source" id="en-detail-table-source"><small>Summarized from ref.<sup><a href="#ref-1" aria-label="Reference 1">1</a></sup>, Table 1, p. xvii. Cold indoor temperatures and insulation are shown separately.</small></p>
+        <h3 id="en-detail-what-does-18c-mean">What does 18°C mean?</h3>
+        <p>The WHO proposed 18°C as a minimum indoor temperature to protect the general population during cold seasons in temperate or colder climates. The evidence does not determine a precise threshold below which harm begins. Older people, children and people with chronic illness, particularly heart or respiratory conditions, may need a higher minimum (p. 34).<sup><a href="#ref-1" aria-label="Reference 1">1</a></sup></p>
+        <p>Research on cold homes has examined respiratory symptoms and blood pressure, among other outcomes. The WHO rated the evidence that warming a cold home reduces cardiovascular risk as moderate, based on findings about blood pressure. For insulation, the guidelines note that outcomes can vary by method and advise ensuring adequate ventilation. A temperature measurement can help identify a cold home, while choosing how to heat or retrofit it requires further decisions (pp. 34–40).<sup><a href="#ref-1" aria-label="Reference 1">1</a></sup></p>
+        <p>In a New Zealand trial involving households with at least one person with chronic respiratory symptoms, adults in insulated homes were less likely to report symptoms such as wheezing. A controlled study of external insulation in the United Kingdom did not detect effects on respiratory symptoms or asthma. The settings and types of work differed, which limits what the label “insulation” alone can tell us about the effects of a particular retrofit (p. 37).<sup><a href="#ref-1" aria-label="Reference 1">1</a></sup></p>
+        <h3 id="en-detail-is-there-a-comparable-temperature-for-summer">Is there a comparable temperature for summer?</h3>
+        <p>The WHO conditionally recommended measures to protect residents from excessive indoor heat. Comfortable or lower-risk temperatures can vary with the local climate and the population. Direct studies of whether reducing indoor heat lowers illness and deaths were scarce, and the certainty of this evidence was rated low to very low. The link between outdoor heat and illness or death, and the relationship between outdoor and indoor temperatures, had stronger support. The recommendation also took account of likely benefits and harms, costs and feasibility (pp. 45–48).<sup><a href="#ref-1" aria-label="Reference 1">1</a></sup></p>
+        <h2 id="en-detail-equity-and-implementation">Equity and implementation</h2>
+        <h3 id="en-detail-who-pays-for-housing-improvements">Who pays for housing improvements?</h3>
+        <p>The guidelines report that lower-income households are more likely to face housing-related health risks. High housing costs can constrain spending on food, energy and medical care. In some countries, Indigenous and minority populations, single parents and people with disabilities are also more likely to live in unsuitable housing (pp. 10–11, 66).<sup><a href="#ref-1" aria-label="Reference 1">1</a></sup></p>
+        <p>An insulation retrofit costs money up front and may reduce the energy needed for heating. Lower-income residents often have a great deal to gain but may struggle to pay for the work. The WHO discusses public support so that improved housing remains within reach of people on low incomes. If benefits go mainly to those who can afford the work, insulation improvements can widen disparities (pp. 38–39).<sup><a href="#ref-1" aria-label="Reference 1">1</a></sup></p>
+        <h3 id="en-detail-what-else-changes-when-a-home-changes">What else changes when a home changes?</h3>
+        <p>A move to relieve crowding can disrupt childcare, schooling, work or other sources of support. The WHO discusses these effects alongside the size and affordability of replacement housing. Where severe deterioration requires demolition, providing housing that lower-income households can access may be needed to avoid inequitable outcomes (pp. 29, 63).<sup><a href="#ref-1" aria-label="Reference 1">1</a></sup></p>
+        <p>The accessibility recommendation takes account of current and future needs among people with functional impairments and of population ageing. The proportion of accessible homes required should be assessed locally and revisited as the population changes. Removing a step or improving the layout can make daily life easier in an individual home. Ensuring that a community has enough such homes is also a question of housing supply (pp. 65–69).<sup><a href="#ref-1" aria-label="Reference 1">1</a></sup></p>
+        <h2 id="en-detail-conclusions-and-public-health-implications">Conclusions and public health implications</h2>
+        <p>The guidelines give housing, building and public health teams a basis for working together and adapting measures to local conditions. Assessing a proposed measure involves looking at likely health benefits, who can use it and who will bear the financial or practical costs (pp. 109–118).<sup><a href="#ref-1" aria-label="Reference 1">1</a></sup></p>
+        <p>A team measuring indoor temperatures could also ask whether a household can afford to keep the heating on and who can authorize changes to the property. That connects the measurement of a cold room with the question of what support the people living there can actually use.</p>
+      </section>
       <div class="article-body article-references">
-      <h2 id="参考文献">参考文献</h2>
+      <h2 id="参考文献" data-en="References">参考文献</h2>
       <ol type="1">
-      <li id="ref-1">World Health Organization. <em>WHO Housing and Health Guidelines</em> (World Health Organization, 2018). <a href="https://www.who.int/publications/i/item/9789241550376">WHO原文</a></li>
+      <li id="ref-1">World Health Organization. <em>WHO Housing and Health Guidelines</em> (World Health Organization, 2018). <a href="https://www.who.int/publications/i/item/9789241550376" data-en="Original WHO publication">WHO原文</a></li>
       </ol>
-      <p class="article-note"><small>本記事はChatGPTを用いて作成しています。</small></p>
+      <p class="article-note"><small data-en="This article was prepared with the help of ChatGPT.">本記事はChatGPTを用いて作成しています。</small></p>
       </div>
     </article>
   </main>
   <script>
-    const readingMode = document.querySelector('.reading-mode');
-    const modeButtons = Array.from(readingMode.querySelectorAll('button'));
-    const readingPanels = modeButtons.map(button => document.getElementById(button.getAttribute('aria-controls')));
+    const modes = document.querySelector('[aria-label="記事の読み方"]');
+    const languagePicker = document.querySelector('.language-picker');
+    const modeButtons = Array.from(modes.querySelectorAll('button'));
+    const languageButtons = Array.from(languagePicker.querySelectorAll('button'));
+    const panelsByLanguage = {
+      ja: ['plain-reading', 'detailed-reading'],
+      en: ['en-plain-reading', 'en-detail-reading'],
+    };
+    const localizedTexts = Array.from(document.querySelectorAll('[data-en]'), element => ({
+      element, japanese: element.textContent, english: element.dataset.en,
+    }));
+    const localizedLabels = Array.from(document.querySelectorAll('[data-en-label]'), element => ({
+      element, japanese: element.getAttribute('aria-label'), english: element.dataset.enLabel,
+    }));
+    const listLinks = Array.from(document.querySelectorAll('[data-list-link]'), link => ({
+      link, href: link.getAttribute('href'),
+    }));
+    let language = 'ja';
+    let mode = 0;
 
-    function showReadingMode(selectedMode) {
+    function updateReadingPanel() {
+      const activePanels = panelsByLanguage[language];
+      for (const ids of Object.values(panelsByLanguage)) {
+        ids.forEach(id => {
+          document.getElementById(id).hidden = id !== activePanels[mode];
+        });
+      }
       modeButtons.forEach((button, index) => {
-        const selected = index === selectedMode;
-        button.setAttribute('aria-pressed', String(selected));
-        readingPanels[index].hidden = !selected;
+        button.setAttribute('aria-controls', activePanels[index]);
+        button.setAttribute('aria-pressed', String(mode === index));
       });
     }
 
+    function setLanguage(nextLanguage) {
+      language = nextLanguage;
+      document.documentElement.lang = language;
+      for (const {element, japanese, english} of localizedTexts) {
+        element.textContent = language === 'en' ? english : japanese;
+      }
+      for (const {element, japanese, english} of localizedLabels) {
+        element.setAttribute('aria-label', language === 'en' ? english : japanese);
+      }
+      for (const button of languageButtons) {
+        button.setAttribute('aria-pressed', String(button.dataset.language === language));
+      }
+      for (const {link, href} of listLinks) {
+        link.href = language === 'en' ? href.replace(/(?=#|$)/, '?lang=en') : href;
+      }
+      updateReadingPanel();
+    }
+
     modeButtons.forEach((button, index) => {
-      button.addEventListener('click', () => showReadingMode(index));
+      button.addEventListener('click', () => {
+        mode = index;
+        updateReadingPanel();
+      });
     });
-    showReadingMode(0);
-    readingMode.hidden = false;
+    for (const button of languageButtons) {
+      button.addEventListener('click', () => setLanguage(button.dataset.language));
+    }
+    setLanguage(new URLSearchParams(location.search).get('lang') === 'en' ? 'en' : 'ja');
+    modes.hidden = false;
+    languagePicker.hidden = false;
   </script>
 </body>
 </html>

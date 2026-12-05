@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>大気汚染とがんの発症、地域のデータから何が見えるか｜見方の下書き</title>
+  <title data-en="What can local data tell us about air pollution and cancer incidence? | Perspectives in Progress">大気汚染とがんの発症、地域のデータから何が見えるか｜見方の下書き</title>
   <meta name="description" content="大気汚染とがんの発症との関連を、地域や性別による差とあわせて読み解きます。">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="見方の下書き">
@@ -100,25 +100,35 @@
     }
     .reading-mode button[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: var(--paper); }
     .reading-mode button:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
-    #detailed-reading > :first-child { margin-top: 0; }
-    #detailed-reading h3 { margin: 1.5rem 0 .55rem; font-size: 1rem; }
-    #detailed-reading ul { padding-inline-start: 1.4rem; }
-    #detailed-reading li + li { margin-top: .7rem; }
+    .detailed-reading > :first-child { margin-top: 0; }
+    .detailed-reading h3 { margin: 1.5rem 0 .55rem; font-size: 1rem; }
+    .detailed-reading ul { padding-inline-start: 1.4rem; }
+    .detailed-reading li + li { margin-top: .7rem; }
     .article-references { padding-top: 0; }
+    .language-picker {
+      margin: 0;
+      padding: 0;
+      border-bottom: 0;
+    }
+    .language-picker button { padding: .35rem .65rem; }
   </style>
 </head>
 <body>
   <header class="site-header page">
-    <a class="wordmark" href="index.html">見方の下書き</a>
-    <nav aria-label="サイト内メニュー">
-      <a href="index.html#articles">記事一覧</a>
+    <a class="wordmark" href="index.html" data-list-link data-en="Perspectives in Progress">見方の下書き</a>
+    <nav aria-label="サイト内メニュー" data-en-label="Site navigation">
+      <a href="index.html#articles" data-list-link data-en="Articles">記事一覧</a>
     </nav>
+    <div class="language-picker reading-mode" role="group" aria-label="表示言語" data-en-label="Language" hidden>
+      <button type="button" data-language="ja" lang="ja" aria-label="JP 日本語" aria-pressed="true">JP</button>
+      <button type="button" data-language="en" lang="en" aria-label="EN English" aria-pressed="false">EN</button>
+    </div>
   </header>
   <main class="reading">
     <article>
       <header class="article-header">
-        <p class="article-meta">論文の解説 · 環境</p>
-        <h1>大気汚染とがんの発症、地域のデータから何が見えるか</h1>
+        <p class="article-meta" data-en="Research article · Environment">論文の解説 · 環境</p>
+        <h1 data-en="What can local data tell us about air pollution and cancer incidence?">大気汚染とがんの発症、地域のデータから何が見えるか</h1>
       </header>
       <div class="view-divider" aria-hidden="true">
         <svg class="arrow-tip" viewBox="0 0 36 52" preserveAspectRatio="none" fill="none" focusable="false">
@@ -151,11 +161,11 @@
                 stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
         </svg>
       </div>
-      <div class="reading-mode" role="group" aria-label="記事の読み方" hidden>
-        <button type="button" aria-controls="plain-reading" aria-pressed="true">読みもの</button>
-        <button type="button" aria-controls="detailed-reading" aria-pressed="false">詳しく</button>
+      <div class="reading-mode" role="group" aria-label="記事の読み方" data-en-label="Reading mode" hidden>
+        <button type="button" aria-controls="plain-reading" aria-pressed="true" data-en="Overview">読みもの</button>
+        <button type="button" aria-controls="detailed-reading" aria-pressed="false" data-en="In depth">詳しく</button>
       </div>
-      <section class="article-body" id="plain-reading" aria-label="読みもの">
+      <section class="article-body" id="plain-reading" lang="ja" aria-label="読みもの">
         <p>毎日吸う空気の汚れは、何年もたったあとに見つかる病気と、どう関わっているのだろう。Zhangらは、2000〜2020年に34の国・地域の952地点で記録された約1億900万件のがんの新規症例をもとに、屋外の大気汚染とがんの発症との関係を調べた。<sup><a href="#ref-1" aria-label="参考文献1">1</a></sup></p>
         <h2 id="人が暮らす場所の空気とがんの記録を重ねる">人が暮らす場所の空気と、がんの記録を重ねる</h2>
         <p>研究で扱ったのは、空気中の細かな粒子であるPM2.5、地表付近のオゾン（O₃）、二酸化窒素（NO₂）の三つだ。衛星データなどを使った濃度の推計と人口分布を組み合わせ、住民が多い場所の濃度をより強く反映した地域の平均を求めた。それをがんの発症データと突き合わせ、気温や人口一人あたりのGDPなども考慮して分析した。<sup><a href="#ref-1" aria-label="参考文献1">1</a></sup></p>
@@ -199,7 +209,7 @@
         <h2 id="誰がどこで汚れた空気を吸っているか">誰が、どこで、汚れた空気を吸っているか</h2>
         <p>公衆衛生の対策にこの研究を生かすなら、地域の平均濃度に加えて、人が長く過ごす場所に目を向けたい。たとえば、幹線道路沿いに住宅や学校、職場が集中する地域では、一日のどの時間に、どんな人がその空気を吸っているだろう。住む場所や働く場所を変えにくい人の生活も手がかりにすれば、地域のどこから測り、どこで対策するかを考えやすくなる。</p>
       </section>
-      <section class="article-body" id="detailed-reading" aria-label="詳しく">
+      <section class="article-body detailed-reading" id="detailed-reading" lang="ja" aria-label="詳しく">
         <h2 id="研究の概要">研究の概要</h2>
         <p><strong>原題</strong>　<em>Global cancer burden associated with long-term exposure to ambient air pollution</em><br />
         <strong>著者・所属</strong>　Gaoxin Zhang、Yingming Li、An Li、Qinghua Zhang、Tiantian Li、Haidong Kan、Patrick L. Kinney、Guibin Jiang。中国科学院、中国科学院大学、中国CDC、復旦大学、イリノイ大学シカゴ校、ボストン大学などの共同研究。<br />
@@ -268,33 +278,192 @@
         <p>この研究は、複数の屋外大気汚染物質とがんの発症の関連を、多くの地域とがんの種類にわたって比較した。PM2.5は三物質の中で発症率との関連が大きく、症例数の推計も最も大きかった。個人の病気の原因や対策の効果を評価するには、地域の平均値に加え、生活圏や職場でのばく露を捉えるデータも必要になる。<sup><a href="#ref-1" aria-label="参考文献1">1</a></sup></p>
         <p>公衆衛生の現場では、地域の平均濃度とともに、<strong>測定点が誰の暮らしを代表しているか</strong>を確かめたい。幹線道路の近くにある学校や住宅、屋外で働く人が長く過ごす場所を地図に重ねると、どこで追加の測定や対策が必要か、具体的な問いが立てられる。</p>
       </section>
+      <section class="article-body" id="en-plain-reading" lang="en" aria-label="Overview" hidden>
+        <p>How does the air we breathe every day relate to illnesses diagnosed years later? Zhang and colleagues examined outdoor air pollution and cancer incidence using data on roughly 109 million new cancer cases from 952 locations across 34 countries and territories between 2000 and 2020.<sup><a href="#ref-1" aria-label="Reference 1">1</a></sup></p>
+        <h2 id="connecting-local-air-pollution-with-cancer-data">Connecting local air pollution with cancer data</h2>
+        <p>The study examined three pollutants: fine particles known as PM2.5, ground-level ozone (O₃), and nitrogen dioxide (NO₂). The researchers combined pollution estimates derived from sources including satellite observations with population data. Their average for each area gave more weight to places where more people lived. They compared those averages with cancer incidence data while accounting for factors such as temperature and gross domestic product per person.<sup><a href="#ref-1" aria-label="Reference 1">1</a></sup></p>
+        <p>Cancer can take time to develop. The researchers therefore estimated the combined association between pollution in a given year and cancer incidence in that year and up to ten years later. The analysis compares pollution levels and cancer counts at the area level. It cannot tell us how much pollution any individual breathed.<sup><a href="#ref-1" aria-label="Reference 1">1</a></sup></p>
+        <p>How pollution is measured also matters. The main ozone analysis used a measure focused on the season when concentrations tend to be highest. Using a year-round measure weakened or even reversed some associations for particular cancers. The table below therefore depends both on the pollutant and on how its concentration was summarized.<sup><a href="#ref-1" aria-label="Reference 1">1</a></sup></p>
+        <h2 id="what-do-16-higher-and-about-882-million-cases-mean">What do “16% higher” and “about 8.82 million cases” mean?</h2>
+        <p>For a 10 µg/m³ difference in concentration, the estimated cancer incidence rate was 16.0% higher for PM2.5, 4.23% higher for ozone, and 11.7% higher for nitrogen dioxide. These are relative differences. A 16% increase from an illustrative baseline of 100 cases per 100,000 people would mean 116 cases per 100,000.<sup><a href="#ref-1" aria-label="Reference 1">1</a></sup></p>
+        <table aria-describedby="en-plain-table-source">
+        <caption>Table 1. Estimated associations between three air pollutants and cancer incidence</caption>
+        <thead>
+        <tr class="header">
+        <th scope="col">Pollutant</th>
+        <th scope="col" style="text-align: right;">Relative difference per 10 µg/m³</th>
+        <th scope="col" style="text-align: right;">Estimated attributable cases</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr class="odd">
+        <td>PM2.5</td>
+        <td style="text-align: right;">+16.0%</td>
+        <td style="text-align: right;">About 8.82 million</td>
+        </tr>
+        <tr class="even">
+        <td>Ozone (O₃)</td>
+        <td style="text-align: right;">+4.23%</td>
+        <td style="text-align: right;">About 2.59 million</td>
+        </tr>
+        <tr class="odd">
+        <td>Nitrogen dioxide (NO₂)</td>
+        <td style="text-align: right;">+11.7%</td>
+        <td style="text-align: right;">About 6.67 million</td>
+        </tr>
+        </tbody>
+        </table>
+        <p class="table-source" id="en-plain-table-source"><small>Adapted from ref.<sup><a href="#ref-1" aria-label="Reference 1">1</a></sup>, Results on p. 1482, Fig. 5 on p. 1485, and Fig. 6 on p. 1486. The combined cancer category excludes non-melanoma skin cancer.</small></p>
+        <p>The case counts come from applying modeled associations to cancer data. Exposure to different pollutants can overlap, so adding the three figures would not give a valid total. The association for PM2.5 also became steeper at higher concentrations. The 16.0% estimate should not be treated as a constant change across the whole concentration range.<sup><a href="#ref-1" aria-label="Reference 1">1</a></sup></p>
+        <h2 id="exposure-and-estimated-burden-differ-across-groups">Exposure and estimated burden differ across groups</h2>
+        <p>The paper notes that air pollution exposure is particularly high in low- and middle-income countries. Ground monitoring stations were unevenly distributed, and the model may miss some of the sharp changes in NO₂ close to roads. Differences between countries or regions tell us something different from who is most exposed within a single neighborhood.<sup><a href="#ref-1" aria-label="Reference 1">1</a></sup></p>
+        <p>Age-standardized cancer incidence overall was higher among men. Yet the model attributed a higher share of cases to PM2.5 and NO₂ among women than among men. For ozone, the shares were similar. The authors leave open how much of these differences may reflect biology, behavior or other factors. The analysis leaves room for unmeasured influences such as workplace exposures.<sup><a href="#ref-1" aria-label="Reference 1">1</a></sup></p>
+        <p>The study also did not account for indoor air pollution or personal habits. Adjusting for an area's GDP per person cannot show how cancer incidence differs by household income within that area.<sup><a href="#ref-1" aria-label="Reference 1">1</a></sup></p>
+        <h2 id="who-breathes-polluted-air-and-where">Who breathes polluted air, and where?</h2>
+        <p>When applying the research to public health, it helps to look at where people spend time as well as at regional averages. In an area with homes, schools and workplaces near a busy road, who breathes that air, and at what times of day? Understanding the routines of people with limited control over where they live or work could help identify where monitoring and action are needed.</p>
+      </section>
+      <section class="article-body detailed-reading" id="en-detail-reading" lang="en" aria-label="In depth" hidden>
+        <h2 id="study-overview">Study overview</h2>
+        <p><strong>Original title</strong> — <em>Global cancer burden associated with long-term exposure to ambient air pollution</em><br />
+        <strong>Authors and affiliations</strong> — Gaoxin Zhang, Yingming Li, An Li, Qinghua Zhang, Tiantian Li, Haidong Kan, Patrick L. Kinney and Guibin Jiang. Institutions include the Chinese Academy of Sciences, the University of Chinese Academy of Sciences, China CDC, Fudan University, the University of Illinois Chicago and Boston University.<br />
+        <strong>Publication</strong> — <em>Nature Health</em>, published online on 24 August 2026.<sup><a href="#ref-1" aria-label="Reference 1">1</a></sup></p>
+        <h2 id="background-and-research-question">Background and research question</h2>
+        <ul>
+        <li><strong>What was already known.</strong> Long-term outdoor air pollution had been studied in relation to cancer, particularly lung cancer. The authors cite prior work on PM2.5 and lung cancer and on nitrogen dioxide and breast cancer, among other examples. Findings vary by pollutant, cancer site and setting.</li>
+        <li><strong>What the study asked.</strong> Previous work had often focused on particular cancers or cities in Europe and North America. The team examined three pollutants and a broad range of cancers in a common framework that included places with relatively high pollution. They examined the size of the associations, how they differed by sex and how many cases the model attributed to each pollutant (pp. 1480–1481).<sup><a href="#ref-1" aria-label="Reference 1">1</a></sup></li>
+        </ul>
+        <h2 id="methods">Methods</h2>
+        <h3 id="what-was-studied">What was studied?</h3>
+        <p>This was an <strong>ecological observational study</strong>, meaning that its units were places and years. It used data on about 109 million new cancer cases across 952 counties, cities and other areas in 34 countries or territories from 2000 to 2020. The four sources were the International Agency for Research on Cancer's CI5plus, U.S. Cancer Statistics, the China Cancer Registry Annual Report and the Global Burden of Disease Study 2021 (GBD). The sources combine cancer registry counts with GBD estimates (pp. 1481, 1488).<sup><a href="#ref-1" aria-label="Reference 1">1</a></sup></p>
+        <p>The outcome was new cancer cases. The authors analyzed 32 site-specific cancers and an aggregate category excluding non-melanoma skin cancer. For descriptive comparisons, they reported age-standardized incidence rates to account for population differences in age structure. In the models relating pollution to incidence, they used the number of cases and the population size for each area and year (pp. 1481, 1488–1489).<sup><a href="#ref-1" aria-label="Reference 1">1</a></sup></p>
+        <h3 id="how-was-exposure-estimated">How was exposure estimated?</h3>
+        <p>The team used annual mean concentrations for PM2.5 and nitrogen dioxide. For ozone, the main measure used the daily maximum eight-hour average to capture the six consecutive months of higher concentrations. They combined concentration estimates based on ground monitoring, satellite observations and other data with population counts. A densely populated grid cell counted more toward an area's estimate than a sparsely populated cell. People within the same area may still have different exposures depending on where they work, travel or live (pp. 1488–1489).<sup><a href="#ref-1" aria-label="Reference 1">1</a></sup></p>
+        <h3 id="how-did-the-model-account-for-time-and-place">How did the model account for time and place?</h3>
+        <p>The authors used a <strong>distributed lag nonlinear model (DLNM)</strong> within a quasi-Poisson regression. A distributed lag lets researchers consider associations over several years at once. Here, the cumulative estimate combines associations for the same year and up to ten years earlier. Ten years is the time window used in the analysis. It does not indicate how long a particular person's cancer took to develop. The models allowed for fixed differences between places, time trends, temperature, wind, precipitation, vegetation and GDP per person, and took population size into account (p. 1489).<sup><a href="#ref-1" aria-label="Reference 1">1</a></sup></p>
+        <h2 id="results">Results</h2>
+        <h3 id="relative-risks-per-10-µgm³">Relative risks per 10 µg/m³</h3>
+        <p>For all cancers in the combined category, the estimated relative differences were +16.0% for PM2.5, +4.23% for ozone and +11.7% for nitrogen dioxide. A relative risk of 1.16 means that the modeled incidence rate was 1.16 times the comparison rate. An illustrative rate of 100 cases per 100,000 would become 116 per 100,000 under that comparison (p. 1482, Fig. 5).<sup><a href="#ref-1" aria-label="Reference 1">1</a></sup></p>
+        <table aria-describedby="en-detail-table-source">
+        <caption>Table 1. Estimates for all cancers in relation to three pollutants</caption>
+        <thead>
+        <tr class="header">
+        <th scope="col">Pollutant</th>
+        <th scope="col" style="text-align: right;">Relative difference</th>
+        <th scope="col" style="text-align: right;">Relative risk (95% CI)</th>
+        <th scope="col" style="text-align: right;">Estimated attributable cases</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr class="odd">
+        <td>PM2.5</td>
+        <td style="text-align: right;">+16.0%</td>
+        <td style="text-align: right;">1.16 (1.15–1.17)</td>
+        <td style="text-align: right;">About 8.82 million</td>
+        </tr>
+        <tr class="even">
+        <td>Ozone</td>
+        <td style="text-align: right;">+4.23%</td>
+        <td style="text-align: right;">1.04 (1.04–1.05)</td>
+        <td style="text-align: right;">About 2.59 million</td>
+        </tr>
+        <tr class="odd">
+        <td>Nitrogen dioxide</td>
+        <td style="text-align: right;">+11.7%</td>
+        <td style="text-align: right;">1.12 (1.11–1.13)</td>
+        <td style="text-align: right;">About 6.67 million</td>
+        </tr>
+        </tbody>
+        </table>
+        <p class="table-source" id="en-detail-table-source"><small>Adapted from ref.<sup><a href="#ref-1" aria-label="Reference 1">1</a></sup>, Results on p. 1482, Fig. 5 on p. 1485, and Fig. 6 on p. 1486. Relative differences come from the Results text. Relative risks and confidence intervals use the rounded values shown in Fig. 5. The combined category excludes non-melanoma skin cancer.</small></p>
+        <p>In Fig. 4, PM2.5 showed a steeper association with incidence at higher concentrations, while the curves for ozone and nitrogen dioxide were closer to linear. The confidence intervals in the table quantify statistical uncertainty under the model. They do not capture all possible errors in estimating exposure or the influence of unmeasured factors (pp. 1482, 1484–1485, 1488).<sup><a href="#ref-1" aria-label="Reference 1">1</a></sup></p>
+        <h3 id="what-do-the-case-counts-tell-us">What do the case counts tell us?</h3>
+        <p>Fig. 5 reports changes in incidence rates for a given difference in concentration. Fig. 6 reports the modeled burden in cases. The team used the cumulative relative risk to estimate a <strong>population attributable fraction (PAF)</strong> and applied it to the relevant case count. The resulting estimates depend on the model and its assumptions. The roughly 109 million cases describes the scale of the study data and should not be substituted for the denominator of each burden estimate. The three case counts cannot be added to estimate a combined burden because people can be exposed to more than one pollutant (pp. 1481–1482, 1486, 1488–1489).<sup><a href="#ref-1" aria-label="Reference 1">1</a></sup></p>
+        <h3 id="differences-by-sex-and-place">Differences by sex and place</h3>
+        <p>Overall age-standardized incidence was 235 per 100,000 among men and 200 per 100,000 among women. The estimated PAF for PM2.5 was about 1.5 times as high among women as among men, and for nitrogen dioxide it was more than 1.3 times as high. The ozone estimates were similar, at 4.37% for men and 4.10% for women. The overall incidence rate describes how often new cases occur. The PAF describes what share of cases the model attributed to an exposure (pp. 1481–1482, Fig. 6c).<sup><a href="#ref-1" aria-label="Reference 1">1</a></sup></p>
+        <p>The authors note that exposure tends to be higher in low- and middle-income countries. The study includes countries at several income levels, but country income says little about individual households. Area-level data cannot establish who had the highest exposures within a city, for instance whether they were lower-income households or residents closer to busy roads (pp. 1480, 1488–1489).<sup><a href="#ref-1" aria-label="Reference 1">1</a></sup></p>
+        <h2 id="discussion-and-limitations">Discussion and limitations</h2>
+        <ul>
+        <li><strong>Comparison with earlier work.</strong> The estimated share of tracheal, bronchial and lung cancer cases attributable to PM2.5 was 17.9% (95% CI 17.0–18.9%). The authors regarded this as close to the GBD 2021 estimate of 19.2% (95% CI 12.4–26.4%). The association between nitrogen dioxide and breast cancer was larger than in a meta-analysis cited by the paper. The authors suggest that the inclusion of places with persistently higher concentrations may help explain the difference (pp. 1484, 1487).<sup><a href="#ref-1" aria-label="Reference 1">1</a></sup></li>
+        <li><strong>Sensitivity to analytical choices.</strong> The main estimates were generally stable when the team varied the adjustment variables. Switching from a high-season ozone measure to a year-round measure weakened or reversed some associations. The team also tested models that included multiple pollutants, though unmeasured co-exposures and interactions between pollutants could still influence the estimates (pp. 1482–1484, 1488).<sup><a href="#ref-1" aria-label="Reference 1">1</a></sup></li>
+        <li><strong>Possible reasons for the differences by sex.</strong> The authors discuss inflammation, oxidative stress and differences in biological response as possible explanations. The aggregate data did not directly measure personal habits, workplace exposure or indoor pollution. The study cannot determine how much of the observed differences reflects biological responses, differences in exposure, or behavior (pp. 1487–1489).<sup><a href="#ref-1" aria-label="Reference 1">1</a></sup></li>
+        </ul>
+        <h2 id="conclusions-and-public-health-implications">Conclusions and public health implications</h2>
+        <p>The study used a common framework to compare several outdoor pollutants and a range of cancers across many places. Of the three pollutants, PM2.5 had the largest estimated association with overall cancer incidence and the largest modeled case count. Evaluating individual causes or the effects of specific interventions would also require information on exposure in people's daily environments and workplaces.<sup><a href="#ref-1" aria-label="Reference 1">1</a></sup></p>
+        <p>A practical question for public health is <strong>whose everyday exposure the monitoring stations represent</strong>. Mapping schools and homes near busy roads, alongside places where people work outdoors, could help identify where additional measurements or interventions may be useful.</p>
+      </section>
       <div class="article-body article-references">
-      <h2 id="参考文献">参考文献</h2>
+      <h2 id="参考文献" data-en="References">参考文献</h2>
       <ol type="1">
       <li id="ref-1">Zhang, G. et al. Global cancer burden associated with long-term exposure to ambient air pollution. <em>Nat. Health</em> <strong>1</strong>, 1480–1491 (2026). <a href="https://doi.org/10.1038/s44360-026-00180-4">https://doi.org/10.1038/s44360-026-00180-4</a></li>
       </ol>
-      <p class="article-note"><small>本記事はChatGPTを用いて作成しています。</small></p>
+      <p class="article-note"><small data-en="This article was prepared with the help of ChatGPT.">本記事はChatGPTを用いて作成しています。</small></p>
       </div>
     </article>
   </main>
   <script>
-    const readingMode = document.querySelector('.reading-mode');
-    const modeButtons = Array.from(readingMode.querySelectorAll('button'));
-    const readingPanels = modeButtons.map(button => document.getElementById(button.getAttribute('aria-controls')));
+    const modes = document.querySelector('[aria-label="記事の読み方"]');
+    const languagePicker = document.querySelector('.language-picker');
+    const modeButtons = Array.from(modes.querySelectorAll('button'));
+    const languageButtons = Array.from(languagePicker.querySelectorAll('button'));
+    const panelsByLanguage = {
+      ja: ['plain-reading', 'detailed-reading'],
+      en: ['en-plain-reading', 'en-detail-reading'],
+    };
+    const localizedTexts = Array.from(document.querySelectorAll('[data-en]'), element => ({
+      element, japanese: element.textContent, english: element.dataset.en,
+    }));
+    const localizedLabels = Array.from(document.querySelectorAll('[data-en-label]'), element => ({
+      element, japanese: element.getAttribute('aria-label'), english: element.dataset.enLabel,
+    }));
+    const listLinks = Array.from(document.querySelectorAll('[data-list-link]'), link => ({
+      link, href: link.getAttribute('href'),
+    }));
+    let language = 'ja';
+    let mode = 0;
 
-    function showReadingMode(selectedMode) {
+    function updateReadingPanel() {
+      const activePanels = panelsByLanguage[language];
+      for (const ids of Object.values(panelsByLanguage)) {
+        ids.forEach(id => {
+          document.getElementById(id).hidden = id !== activePanels[mode];
+        });
+      }
       modeButtons.forEach((button, index) => {
-        const selected = index === selectedMode;
-        button.setAttribute('aria-pressed', String(selected));
-        readingPanels[index].hidden = !selected;
+        button.setAttribute('aria-controls', activePanels[index]);
+        button.setAttribute('aria-pressed', String(mode === index));
       });
     }
 
+    function setLanguage(nextLanguage) {
+      language = nextLanguage;
+      document.documentElement.lang = language;
+      for (const {element, japanese, english} of localizedTexts) {
+        element.textContent = language === 'en' ? english : japanese;
+      }
+      for (const {element, japanese, english} of localizedLabels) {
+        element.setAttribute('aria-label', language === 'en' ? english : japanese);
+      }
+      for (const button of languageButtons) {
+        button.setAttribute('aria-pressed', String(button.dataset.language === language));
+      }
+      for (const {link, href} of listLinks) {
+        link.href = language === 'en' ? href.replace(/(?=#|$)/, '?lang=en') : href;
+      }
+      updateReadingPanel();
+    }
+
     modeButtons.forEach((button, index) => {
-      button.addEventListener('click', () => showReadingMode(index));
+      button.addEventListener('click', () => {
+        mode = index;
+        updateReadingPanel();
+      });
     });
-    showReadingMode(0);
-    readingMode.hidden = false;
+    for (const button of languageButtons) {
+      button.addEventListener('click', () => setLanguage(button.dataset.language));
+    }
+    setLanguage(new URLSearchParams(location.search).get('lang') === 'en' ? 'en' : 'ja');
+    modes.hidden = false;
+    languagePicker.hidden = false;
   </script>
 </body>
 </html>

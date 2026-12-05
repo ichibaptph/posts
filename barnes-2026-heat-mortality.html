@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>暑さに関連する死亡、人為的な温暖化でどれだけ増えた？｜見方の下書き</title>
+  <title data-en="How much has human-caused warming increased heat-related deaths? | Perspectives in Progress">暑さに関連する死亡、人為的な温暖化でどれだけ増えた？｜見方の下書き</title>
   <meta name="description" content="欧州854都市の研究から、人為的な温暖化が暑さに関連する死亡に与えた影響と、年齢・地域による差を読み解きます。">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="見方の下書き">
@@ -115,25 +115,35 @@
     }
     .reading-mode button[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: var(--paper); }
     .reading-mode button:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
-    #detailed-reading > :first-child { margin-top: 0; }
-    #detailed-reading h3 { margin: 1.5rem 0 .55rem; font-size: 1rem; }
-    #detailed-reading ul { padding-inline-start: 1.4rem; }
-    #detailed-reading li + li { margin-top: .7rem; }
+    .detailed-reading > :first-child { margin-top: 0; }
+    .detailed-reading h3 { margin: 1.5rem 0 .55rem; font-size: 1rem; }
+    .detailed-reading ul { padding-inline-start: 1.4rem; }
+    .detailed-reading li + li { margin-top: .7rem; }
     .article-references { padding-top: 0; }
+    .language-picker {
+      margin: 0;
+      padding: 0;
+      border-bottom: 0;
+    }
+    .language-picker button { padding: .35rem .65rem; }
   </style>
 </head>
 <body>
   <header class="site-header page">
-    <a class="wordmark" href="index.html">見方の下書き</a>
-    <nav aria-label="サイト内メニュー">
-      <a href="index.html#articles">記事一覧</a>
+    <a class="wordmark" href="index.html" data-list-link data-en="Perspectives in Progress">見方の下書き</a>
+    <nav aria-label="サイト内メニュー" data-en-label="Site navigation">
+      <a href="index.html#articles" data-list-link data-en="Articles">記事一覧</a>
     </nav>
+    <div class="language-picker reading-mode" role="group" aria-label="表示言語" data-en-label="Language" hidden>
+      <button type="button" data-language="ja" lang="ja" aria-label="JP 日本語" aria-pressed="true">JP</button>
+      <button type="button" data-language="en" lang="en" aria-label="EN English" aria-pressed="false">EN</button>
+    </div>
   </header>
   <main class="reading">
     <article>
       <header class="article-header">
-        <p class="article-meta">論文の解説 · 環境</p>
-        <h1>暑さに関連する死亡、人為的な温暖化でどれだけ増えた？</h1>
+        <p class="article-meta" data-en="Research article · Environment">論文の解説 · 環境</p>
+        <h1 data-en="How much has human-caused warming increased heat-related deaths?">暑さに関連する死亡、人為的な温暖化でどれだけ増えた？</h1>
       </header>
       <div class="view-divider" aria-hidden="true">
         <svg class="arrow-tip" viewBox="0 0 36 52" preserveAspectRatio="none" fill="none" focusable="false">
@@ -166,11 +176,11 @@
                 stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
         </svg>
       </div>
-      <div class="reading-mode" role="group" aria-label="記事の読み方" hidden>
-        <button type="button" aria-controls="plain-reading" aria-pressed="true">読みもの</button>
-        <button type="button" aria-controls="detailed-reading" aria-pressed="false">詳しく</button>
+      <div class="reading-mode" role="group" aria-label="記事の読み方" data-en-label="Reading mode" hidden>
+        <button type="button" aria-controls="plain-reading" aria-pressed="true" data-en="Overview">読みもの</button>
+        <button type="button" aria-controls="detailed-reading" aria-pressed="false" data-en="In depth">詳しく</button>
       </div>
-      <section class="article-body" id="plain-reading" aria-label="読みもの">
+      <section class="article-body" id="plain-reading" lang="ja" aria-label="読みもの">
         <p>暑さで亡くなる人が増えているとき、そのうちどれだけが、人間の活動による温暖化で増えたと考えられるのだろう。Barnesらは、欧州30か国の854都市を対象に、2000年から2025年までの夏（6〜8月）について、この問いを調べた。<sup><a href="#ref-1" aria-label="参考文献1">1</a></sup></p>
         <h2 id="同じ夏を二つの気温で比べる">同じ夏を、二つの気温で比べる</h2>
         <p>研究チームは、実際の気候を再現した日ごとの気温と、人間の活動による温暖化がなかった場合の気温を用意した。後者は、気候モデルなどを使って、人為的な温暖化の分を差し引いた仮想の気温だ。都市と年齢層ごとに、過去のデータから求めた気温と死亡の関係をそれぞれに当てはめ、二つの条件で暑さに関連する死亡がどれだけ見込まれるかを比べた。その差が、温暖化によって増えたと推計される人数になる。<sup><a href="#ref-1" aria-label="参考文献1">1</a></sup></p>
@@ -236,7 +246,7 @@
         <h2 id="暑さから逃れられる場所は誰に届くか">暑さから逃れられる場所は、誰に届くか</h2>
         <p>公衆衛生の対策を考えるとき、都市全体で暑さの負担が大きくなっているという推計は出発点になる。そこからもう一歩、暑い夜に室温が下がらない家で暮らす人や、涼しい場所まで自力で移動しづらい人が、どこにいるのかを知りたい。都市の平均に加えて、住まいや移動の条件を地域で確かめると、対策が届きにくい場所が見えてくるかもしれない。</p>
       </section>
-      <section class="article-body" id="detailed-reading" aria-label="詳しく">
+      <section class="article-body detailed-reading" id="detailed-reading" lang="ja" aria-label="詳しく">
         <h2 id="研究の概要">研究の概要</h2>
         <p><strong>原題</strong>　<em>Heat-related urban mortality attributable to human-induced climate change in Europe from 2000 to 2025</em><br />
         <strong>著者・所属</strong>　Clair Barnesら。インペリアル・カレッジ・ロンドン、ロンドン大学衛生熱帯医学大学院、コペンハーゲン大学、ベルン大学などの共同研究。<br />
@@ -321,33 +331,231 @@
         <p>この論文が示したのは、欧州854都市の夏において、人為的な温暖化が暑さ関連死亡を増やしたとする推計と、その寄与が長い期間で大きくなったことだ。温室効果ガスの削減は暑さをさらに押し上げる要因に対応する。暑さ対策は、すでに生活の場にあるリスクを減らす。どちらも研究の結論が扱う別々の課題になる（p. 1574）。<sup><a href="#ref-1" aria-label="参考文献1">1</a></sup></p>
         <p>地域で対策を考えるなら、気温や高齢者の割合に加え、夜も室温が下がりにくい住まいや、暑い日に自力で涼しい場所へ移動しづらい人がどこにいるかを確かめたい。同じ都市に暮らす人の中で、誰が既存の対策を利用できるかという問いが、都市平均から暮らしの現場へ移る手がかりになる。</p>
       </section>
+      <section class="article-body" id="en-plain-reading" lang="en" aria-label="Overview" hidden>
+        <p>When deaths related to heat rise, how much of the increase is associated with warming caused by human activity? Barnes and colleagues studied this question across 854 cities in 30 European countries, covering June through August of each year from 2000 to 2025.<sup><a href="#ref-1" aria-label="Reference 1">1</a></sup></p>
+        <h2 id="en-plain-comparing-the-same-summer-under-two-sets-of-temperatures">Comparing the same summer under two sets of temperatures</h2>
+        <p>The researchers compared daily temperatures representing the climate as it was with temperatures estimated for a world without human-caused warming. To construct the second set, they used climate models and observations to estimate and subtract the temperature increase attributable to human activities. They applied previously estimated relationships between temperature and mortality for each city and age group to both sets of temperatures. The difference between the two estimates is the number of deaths the model attributes to human-caused warming.<sup><a href="#ref-1" aria-label="Reference 1">1</a></sup></p>
+        <p>Over the 26 summers, the researchers estimated about 430,000 heat-related deaths in the cities studied. About 234,000 deaths, or 55%, were attributed to human-caused warming. The estimated share rose from 39% in 2000 to 68% in 2025. These are population-level estimates based on the relationship between temperature and mortality. They do not identify the cause of death of any individual.<sup><a href="#ref-1" aria-label="Reference 1">1</a></sup></p>
+        <figure class="article-figure">
+          <img src="assets/barnes-2026-fig-3c.png" width="705" height="660" alt="The median estimated share rose from 39% in 2000 to 68% in 2025, with year-to-year fluctuations.">
+          <figcaption>
+            <strong>Figure 1. Estimated share of heat-related deaths attributable to human-caused warming</strong>
+            <span>The red line shows the median estimate for each year. The shaded band shows the 95% uncertainty interval. A value of 0.6 on the vertical axis means 60%.</span>
+            <small>Ref.<sup><a href="#ref-1" aria-label="Reference 1">1</a></sup>, p. 1571, Fig. 3c. Cropped from Barnes et al. <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</small>
+          </figcaption>
+        </figure>
+
+        <p>The highest estimated annual toll was in 2022, followed by 2003. Summers with similarly high estimates occurred more often in recent years. Annual death counts varied, while the estimated share attributable to warming increased over the period.<sup><a href="#ref-1" aria-label="Reference 1">1</a></sup></p>
+        <p>The 55% figure is a median estimate. Its empirical 95% uncertainty interval was 44–63%, including values below half. Allowing population and mortality rates to vary over time produced a broadly similar attributable share. The main analysis may nevertheless underestimate the number of deaths in recent years. The reported intervals do not reflect every uncertainty, including those arising from population data and how city boundaries were defined.<sup><a href="#ref-1" aria-label="Reference 1">1</a></sup></p>
+        <h2 id="en-plain-the-burden-differed-by-age-and-region">The burden differed by age and region</h2>
+        <p>About 166,000 estimated heat-related deaths occurred among people aged 85 and over, including about 96,000 attributed to human-caused warming. The authors point to higher underlying mortality, more chronic conditions and reduced ability to regulate body temperature as possible contributors to the burden among older people.<sup><a href="#ref-1" aria-label="Reference 1">1</a></sup></p>
+        <table aria-describedby="en-plain-table-source">
+        <caption>Table 1. Estimated heat-related deaths by age group</caption>
+        <thead>
+        <tr class="header">
+        <th scope="col">Age group</th>
+        <th scope="col" style="text-align: right;">Estimated heat-related deaths</th>
+        <th scope="col" style="text-align: right;">Estimated deaths attributable to human-caused warming</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr class="odd">
+        <td>20–44</td>
+        <td style="text-align: right;">12,116</td>
+        <td style="text-align: right;">4,321</td>
+        </tr>
+        <tr class="even">
+        <td>45–64</td>
+        <td style="text-align: right;">58,970</td>
+        <td style="text-align: right;">28,056</td>
+        </tr>
+        <tr class="odd">
+        <td>65–74</td>
+        <td style="text-align: right;">68,881</td>
+        <td style="text-align: right;">36,607</td>
+        </tr>
+        <tr class="even">
+        <td>75–84</td>
+        <td style="text-align: right;">123,455</td>
+        <td style="text-align: right;">68,562</td>
+        </tr>
+        <tr class="odd">
+        <td>85 and over</td>
+        <td style="text-align: right;">165,992</td>
+        <td style="text-align: right;">95,583</td>
+        </tr>
+        <tr class="even">
+        <td>Overall</td>
+        <td style="text-align: right;">430,365</td>
+        <td style="text-align: right;">233,626</td>
+        </tr>
+        </tbody>
+        </table>
+        <p class="table-source" id="en-plain-table-source"><small>From ref.<sup><a href="#ref-1" aria-label="Reference 1">1</a></sup>, p. 1568, Table 1. These are median estimates for the summers of 2000–2025. The individual age-group medians do not necessarily add up to the overall median.</small></p>
+        <p>Even after accounting for differences in age structure, estimated heat-related mortality rates tended to be higher in southern and southeastern Europe. The share of deaths attributed to human-caused warming and the death rate per resident answer different questions. For example, the Irish cities in the study had a high estimated attributable share, with considerable uncertainty, and a lower estimated death rate than the Croatian cities in the study. These comparisons cover the cities included in the analysis.<sup><a href="#ref-1" aria-label="Reference 1">1</a></sup></p>
+        <h2 id="en-plain-inequalities-that-city-averages-can-miss">Inequalities that city averages can miss</h2>
+        <p>The researchers used a daily average outdoor temperature for each city. Within a city, greenery, housing quality and access to air conditioning can all affect how much heat someone experiences. The authors state that the analysis cannot capture such differences or differences linked to socioeconomic circumstances. They also held the temperature–mortality relationship constant, so the study does not show how changes to housing or public health measures may have altered people's vulnerability over time.<sup><a href="#ref-1" aria-label="Reference 1">1</a></sup></p>
+        <h2 id="en-plain-who-can-find-relief-from-the-heat">Who can find relief from the heat?</h2>
+        <p>The city-level estimates give public health teams a place to start. Local information can help identify people whose homes stay hot at night or who cannot easily reach a cooler place. Looking at housing and mobility alongside citywide temperatures can help show where existing heat protection is hardest to access.</p>
+      </section>
+      <section class="article-body detailed-reading" id="en-detail-reading" lang="en" aria-label="In depth" hidden>
+        <h2 id="en-detail-study-overview">Study overview</h2>
+        <p><strong>Original title</strong> — <em>Heat-related urban mortality attributable to human-induced climate change in Europe from 2000 to 2025</em><br />
+        <strong>Authors and affiliations</strong> — Clair Barnes and colleagues from institutions including Imperial College London, the London School of Hygiene &amp; Tropical Medicine, the University of Copenhagen and the University of Bern.<br />
+        <strong>Publication</strong> — <em>Nature Health</em>, published online on 14 October 2026.<sup><a href="#ref-1" aria-label="Reference 1">1</a></sup></p>
+        <h2 id="en-detail-background-and-research-question">Background and research question</h2>
+        <p>Earlier studies examined how much human-caused climate change contributed to heat-related deaths during specific events, including the European heatwave of 2003. The authors also cite a long-term international study that attributed around 37% of warm-season heat-related deaths to human-caused climate change from 1991 to 2018. That estimate and this paper's 55% cover different periods and places and use different analytical conditions, so subtracting one from the other would not measure a change over time (pp. 1567–1568, 1573).<sup><a href="#ref-1" aria-label="Reference 1">1</a></sup></p>
+        <p>Barnes and colleagues asked how the contribution of warming changed when they used the same analytical framework across 26 summers. The long series let them examine the overall direction of change, the variation between years and differences across ages and places (pp. 1567–1569).<sup><a href="#ref-1" aria-label="Reference 1">1</a></sup></p>
+        <h2 id="en-detail-methods">Methods</h2>
+        <h3 id="en-detail-cities-years-and-age-groups">Cities, years and age groups</h3>
+        <p>The analysis covered 854 cities in 30 European countries with a combined population of about 158.5 million. It included June through August for each year from 2000 to 2025 and five age groups from ages 20–44 to 85 and over. City- and age-specific temperature–mortality curves came from prior research. The team behind those curves started with daily mortality records in 232 cities, so the amount of directly observed mortality data was not identical across all 854 cities (pp. 1568, 1570, 1575).<sup><a href="#ref-1" aria-label="Reference 1">1</a></sup></p>
+        <h3 id="en-detail-how-the-researchers-modeled-a-world-without-human-caused-warming">How the researchers modeled a world without human-caused warming</h3>
+        <ol type="1">
+        <li><strong>Temperatures under the climate as it was.</strong> The researchers obtained daily mean temperatures for each city from ERA5-Land, which combines observations and a weather model.</li>
+        <li><strong>Temperatures without human-caused warming.</strong> They used observations and multiple climate models to estimate how much global warming raised temperatures in each city and month. They then subtracted the estimated human contribution from the first temperature series.</li>
+        <li><strong>Deaths under the two scenarios.</strong> They applied the same city- and age-specific curves to both series. They counted heat-related deaths on summer days above the temperature at which the model estimated mortality risk to be lowest. The difference between the two mortality estimates was attributed to human-caused warming (pp. 1574–1575).<sup><a href="#ref-1" aria-label="Reference 1">1</a></sup></li>
+        </ol>
+        <p>In the main analysis, population, baseline mortality and the temperature–mortality relationship were held constant. More older residents and warmer summers can both affect real-world death counts. Holding demographic conditions fixed helps isolate the contribution of temperature within the model. In a sensitivity analysis, the researchers let population and mortality rates change by year (pp. 1569, 1571–1573).<sup><a href="#ref-1" aria-label="Reference 1">1</a></sup></p>
+        <h2 id="en-detail-results">Results</h2>
+        <h3 id="en-detail-overall-estimates-and-change-over-time">Overall estimates and change over time</h3>
+        <p>Across the 26 summers, the study estimated 430,365 heat-related deaths, of which 233,626 were attributed to human-caused warming. The empirical 95% uncertainty interval for the attributable count was 184,565–274,584. The median attributable share was 55%, with an interval of 44–63%. The statement “more than half” describes the median estimate (p. 1568, Table 1).<sup><a href="#ref-1" aria-label="Reference 1">1</a></sup></p>
+        <table aria-describedby="en-detail-table-source">
+        <caption>Table 1. Estimated deaths and attributable shares in four summers</caption>
+        <thead>
+        <tr class="header">
+        <th scope="col">Year</th>
+        <th scope="col" style="text-align: right;">Estimated heat-related deaths</th>
+        <th scope="col" style="text-align: right;">Estimated deaths attributable to warming</th>
+        <th scope="col" style="text-align: right;">Attributable share</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr class="odd">
+        <td>2000</td>
+        <td style="text-align: right;">9,720</td>
+        <td style="text-align: right;">3,798</td>
+        <td style="text-align: right;">39%</td>
+        </tr>
+        <tr class="even">
+        <td>2003</td>
+        <td style="text-align: right;">28,462</td>
+        <td style="text-align: right;">11,867</td>
+        <td style="text-align: right;">42%</td>
+        </tr>
+        <tr class="odd">
+        <td>2022</td>
+        <td style="text-align: right;">29,480</td>
+        <td style="text-align: right;">17,215</td>
+        <td style="text-align: right;">59%</td>
+        </tr>
+        <tr class="even">
+        <td>2025</td>
+        <td style="text-align: right;">24,572</td>
+        <td style="text-align: right;">16,768</td>
+        <td style="text-align: right;">68%</td>
+        </tr>
+        </tbody>
+        </table>
+        <p class="table-source" id="en-detail-table-source"><small>Adapted from ref.<sup><a href="#ref-1" aria-label="Reference 1">1</a></sup>, Extended Data Table 1 (PDF page 12). Each column reports a separately calculated median.</small></p>
+        <p>The model estimated fewer heat-related deaths in 2025 than in 2003, and attributed both a larger number and a larger share to human-caused warming in 2025. Accounting for the difference between the heat burden expected without human-caused warming and the burden added by it helps explain how these results can coexist. The annual series fluctuates, so the rise between 2000 and 2025 does not imply an increase every year (pp. 1570–1572, Fig. 3, Extended Data Table 1).<sup><a href="#ref-1" aria-label="Reference 1">1</a></sup></p>
+        <figure class="article-figure">
+          <img src="assets/barnes-2026-fig-3c.png" width="705" height="660" alt="The median estimated share rose from 39% in 2000 to 68% in 2025, with year-to-year fluctuations.">
+          <figcaption>
+            <strong>Figure 1. Estimated share of heat-related deaths attributable to human-caused warming</strong>
+            <span>The red line shows the median estimate for each year. The shaded band shows the 95% uncertainty interval. A value of 0.6 on the vertical axis means 60%.</span>
+            <small>Ref.<sup><a href="#ref-1" aria-label="Reference 1">1</a></sup>, p. 1571, Fig. 3c. Cropped from Barnes et al. <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</small>
+          </figcaption>
+        </figure>
+
+        <h3 id="en-detail-differences-by-age-and-place">Differences by age and place</h3>
+        <p>The researchers estimated 165,992 heat-related deaths among those aged 85 and over, with 95,583 attributed to warming and a median attributable share of 58%. Among people aged 20–44, the estimated attributable count was 4,321 and the median share was 36%. The groups differ in population size and baseline mortality. The counts do not tell us how many times higher an individual's risk was. The authors discuss baseline mortality, chronic illness and differences in temperature regulation as possible contributors among older people (pp. 1568, 1573).<sup><a href="#ref-1" aria-label="Reference 1">1</a></sup></p>
+        <p>After adjusting for age structure, estimated annual heat-related deaths per million residents tended to be more numerous in the cities studied in southern and southeastern Europe. For the cities grouped by country, the estimates were 327 per million in Croatia, 226 in Malta and 223 in Romania. The Irish cities had a relatively high estimated attributable share but a comparatively low age-standardized death rate. A large burden per resident and a large share attributable to warming describe distinct aspects of risk (p. 1570, Table 2).<sup><a href="#ref-1" aria-label="Reference 1">1</a></sup></p>
+        <h2 id="en-detail-discussion-and-limitations">Discussion and limitations</h2>
+        <h3 id="en-detail-what-the-uncertainty-intervals-cover">What the uncertainty intervals cover</h3>
+        <p>The team repeated the calculations while varying estimates of human-caused warming and the relationship between temperature and mortality. They reported the median and the 2.5th and 97.5th percentiles of the resulting estimates. These intervals do not capture uncertainty in every input, including population data, baseline mortality, city boundaries and the structure of the climate models (pp. 1573, 1575).<sup><a href="#ref-1" aria-label="Reference 1">1</a></sup></p>
+        <h3 id="en-detail-population-change-and-adaptation">Population change and adaptation</h3>
+        <p>Allowing population and mortality rates to vary produced a broadly similar attributable share, and brought the estimated death totals for 2003 and 2025 closer together. The authors suggest that the main analysis may underestimate deaths in recent years. Holding temperature–mortality relationships constant means the study does not explicitly account for changes in vulnerability, such as those that might follow changes in housing, air conditioning or public health preparedness (pp. 1571–1574).<sup><a href="#ref-1" aria-label="Reference 1">1</a></sup></p>
+        <h3 id="en-detail-what-differs-from-earlier-heatwave-studies">What differs from earlier heatwave studies?</h3>
+        <p>The authors describe differences between their estimates for London and Paris in 2003 and those of an earlier study. That study focused on days when apparent temperatures passed a city-specific threshold. This analysis includes summer days above the estimated minimum-mortality temperature, including relatively warm days. Comparing the results calls for checking both the temperature measure and which days each study included (p. 1573).<sup><a href="#ref-1" aria-label="Reference 1">1</a></sup></p>
+        <h3 id="en-detail-inequalities-within-cities">Inequalities within cities</h3>
+        <p>The study averaged temperature grids of about 11 km over each city. It could not capture variation linked to green space, local heat islands, housing, access to cooling or income. Daily means also cannot distinguish the contributions of hot nights and humidity. Results for these cities cannot necessarily be generalized to entire countries, including rural areas. Finer-scale exposure data would be needed to examine how the burden is distributed within cities (pp. 1573–1574).<sup><a href="#ref-1" aria-label="Reference 1">1</a></sup></p>
+        <h2 id="en-detail-conclusions-and-public-health-implications">Conclusions and public health implications</h2>
+        <p>This study estimates that human-caused warming added to summer heat-related deaths in 854 European cities and that its contribution increased over the period studied. The authors call for emissions reductions alongside adaptation. One addresses the warming that intensifies heat, while the other addresses risks people already face (p. 1574).<sup><a href="#ref-1" aria-label="Reference 1">1</a></sup></p>
+        <p>When planning local responses, it would be useful to know not just the temperature and age distribution, but also where homes fail to cool at night and where residents struggle to reach a cooler place. That information can help connect citywide estimates to people's ability to use existing protections.</p>
+      </section>
       <div class="article-body article-references">
-      <h2 id="参考文献">参考文献</h2>
+      <h2 id="参考文献" data-en="References">参考文献</h2>
       <ol type="1">
       <li id="ref-1">Barnes, C. et al. Heat-related urban mortality attributable to human-induced climate change in Europe from 2000 to 2025. <em>Nat. Health</em> <strong>1</strong>, 1567–1577 (2026). <a href="https://doi.org/10.1038/s44360-026-00209-8">https://doi.org/10.1038/s44360-026-00209-8</a></li>
       </ol>
-      <p class="article-note"><small>本記事はChatGPTを用いて作成しています。</small></p>
+      <p class="article-note"><small data-en="This article was prepared with the help of ChatGPT.">本記事はChatGPTを用いて作成しています。</small></p>
       </div>
     </article>
   </main>
   <script>
-    const readingMode = document.querySelector('.reading-mode');
-    const modeButtons = Array.from(readingMode.querySelectorAll('button'));
-    const readingPanels = modeButtons.map(button => document.getElementById(button.getAttribute('aria-controls')));
+    const modes = document.querySelector('[aria-label="記事の読み方"]');
+    const languagePicker = document.querySelector('.language-picker');
+    const modeButtons = Array.from(modes.querySelectorAll('button'));
+    const languageButtons = Array.from(languagePicker.querySelectorAll('button'));
+    const panelsByLanguage = {
+      ja: ['plain-reading', 'detailed-reading'],
+      en: ['en-plain-reading', 'en-detail-reading'],
+    };
+    const localizedTexts = Array.from(document.querySelectorAll('[data-en]'), element => ({
+      element, japanese: element.textContent, english: element.dataset.en,
+    }));
+    const localizedLabels = Array.from(document.querySelectorAll('[data-en-label]'), element => ({
+      element, japanese: element.getAttribute('aria-label'), english: element.dataset.enLabel,
+    }));
+    const listLinks = Array.from(document.querySelectorAll('[data-list-link]'), link => ({
+      link, href: link.getAttribute('href'),
+    }));
+    let language = 'ja';
+    let mode = 0;
 
-    function showReadingMode(selectedMode) {
+    function updateReadingPanel() {
+      const activePanels = panelsByLanguage[language];
+      for (const ids of Object.values(panelsByLanguage)) {
+        ids.forEach(id => {
+          document.getElementById(id).hidden = id !== activePanels[mode];
+        });
+      }
       modeButtons.forEach((button, index) => {
-        const selected = index === selectedMode;
-        button.setAttribute('aria-pressed', String(selected));
-        readingPanels[index].hidden = !selected;
+        button.setAttribute('aria-controls', activePanels[index]);
+        button.setAttribute('aria-pressed', String(mode === index));
       });
     }
 
+    function setLanguage(nextLanguage) {
+      language = nextLanguage;
+      document.documentElement.lang = language;
+      for (const {element, japanese, english} of localizedTexts) {
+        element.textContent = language === 'en' ? english : japanese;
+      }
+      for (const {element, japanese, english} of localizedLabels) {
+        element.setAttribute('aria-label', language === 'en' ? english : japanese);
+      }
+      for (const button of languageButtons) {
+        button.setAttribute('aria-pressed', String(button.dataset.language === language));
+      }
+      for (const {link, href} of listLinks) {
+        link.href = language === 'en' ? href.replace(/(?=#|$)/, '?lang=en') : href;
+      }
+      updateReadingPanel();
+    }
+
     modeButtons.forEach((button, index) => {
-      button.addEventListener('click', () => showReadingMode(index));
+      button.addEventListener('click', () => {
+        mode = index;
+        updateReadingPanel();
+      });
     });
-    showReadingMode(0);
-    readingMode.hidden = false;
+    for (const button of languageButtons) {
+      button.addEventListener('click', () => setLanguage(button.dataset.language));
+    }
+    setLanguage(new URLSearchParams(location.search).get('lang') === 'en' ? 'en' : 'ja');
+    modes.hidden = false;
+    languagePicker.hidden = false;
   </script>
 </body>
 </html>
