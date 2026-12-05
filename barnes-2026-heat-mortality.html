@@ -93,6 +93,33 @@
     .table-source, .article-note { color: var(--secondary); padding-top: .55rem; }
     .article-body ol { padding-left: 1.5rem; }
     .article-body .article-note { margin-top: 1.5rem; border-top: 1px solid var(--rule); }
+    .reading-mode {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .4rem;
+      margin-top: 1rem;
+      padding-bottom: .6rem;
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .reading-mode[hidden] { display: none; }
+    .reading-mode button {
+      padding: .5rem .8rem;
+      border: 1px solid var(--rule);
+      border-radius: .2rem;
+      background: var(--paper);
+      color: var(--ink);
+      font: inherit;
+      font-size: .88rem;
+      cursor: pointer;
+    }
+    .reading-mode button[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: var(--paper); }
+    .reading-mode button:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
+    #detailed-reading > :first-child { margin-top: 0; }
+    #detailed-reading h3 { margin: 1.5rem 0 .55rem; font-size: 1rem; }
+    #detailed-reading ul { padding-inline-start: 1.4rem; }
+    #detailed-reading li + li { margin-top: .7rem; }
+    .article-references { padding-top: 0; }
   </style>
 </head>
 <body>
@@ -139,71 +166,162 @@
                 stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
         </svg>
       </div>
-      <div class="article-body">
-      <p>暑さで亡くなる人が増えているとき、そのうちどれだけが、人間の活動による温暖化で増えたと考えられるのだろう。Barnesらは、欧州30か国の854都市を対象に、2000年から2025年までの夏（6〜8月）について、この問いを調べた。<sup><a href="#ref-1" aria-label="参考文献1">1</a></sup></p>
-      <h2 id="同じ夏を二つの気温で比べる">同じ夏を、二つの気温で比べる</h2>
-      <p>研究チームは、実際の気候を再現した日ごとの気温と、人間の活動による温暖化がなかった場合の気温を用意した。後者は、気候モデルなどを使って、人為的な温暖化の分を差し引いた仮想の気温だ。都市と年齢層ごとに、過去のデータから求めた気温と死亡の関係をそれぞれに当てはめ、二つの条件で暑さに関連する死亡がどれだけ見込まれるかを比べた。その差が、温暖化によって増えたと推計される人数になる。<sup><a href="#ref-1" aria-label="参考文献1">1</a></sup></p>
-      <p>26年間に対象都市で暑さに関連して亡くなったと推計されたのは約43万人。そのうち約23万人、割合にして55％が人為的な温暖化に起因すると推計された。この割合は2000年の39％から2025年には68％に上昇した。研究が数えているのは、気温と死亡の関係から見積もった集団全体への影響だ。一人ひとりの死因を判定した数字とは意味が異なる。<sup><a href="#ref-1" aria-label="参考文献1">1</a></sup></p>
-      <figure class="article-figure">
-        <img src="assets/barnes-2026-fig-3c.png" width="705" height="660" alt="2000年から2025年にかけて、年ごとの変動を伴いながら、割合の推計中央値が39％から68％に上昇した。">
-        <figcaption>
-          <strong>図1｜暑さに関連する推計死亡のうち、人為的な温暖化に起因する割合</strong>
-          <span>赤い線はその年の推計の中央値、薄い帯は95％の不確かさの範囲。縦軸の0.6は60％を表す。</span>
-          <small>文献<sup><a href="#ref-1" aria-label="参考文献1">1</a></sup>、p. 1571、Fig. 3c。Barnesらの原図のパネルcを切り出して掲載。<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>。</small>
-        </figcaption>
-      </figure>
-      <p>年間の推計死亡数が最も多かったのは2022年、次いで2003年だった。2003年のように死亡数の多い夏が、近年はより頻繁に現れている。年ごとの死者数にはばらつきがある一方、温暖化に起因すると推計された割合は、期間を通じて上昇した。<sup><a href="#ref-1" aria-label="参考文献1">1</a></sup></p>
-      <p>55％は推計値の中央値だ。論文が示した95％の経験的な不確かさの区間は44〜63％で、半分を下回る値も含まれる。人口や死亡率を年ごとに変えて計算し直しても、温暖化に起因する割合は大きく変わらなかった。一方、近年の死亡数そのものは、主な分析が少なめに見積もっている可能性がある。論文の区間には、人口データや都市の境界の定め方など、すべての不確かさが織り込まれているわけではない。<sup><a href="#ref-1" aria-label="参考文献1">1</a></sup></p>
-      <h2 id="負担には年齢と地域で差がある">負担には、年齢と地域で差がある</h2>
-      <p>推計された死亡は高齢層に集中した。85歳以上で暑さに関連する死亡は約16万6千人で、そのうち約9万6千人が人為的な温暖化に起因すると推計された。著者らは、その背景として、もともとの死亡率の高さ、持病の多さ、体温調節機能の低下などが重なる可能性を挙げている。<sup><a href="#ref-1" aria-label="参考文献1">1</a></sup></p>
-      <table aria-describedby="table-source">
-      <caption>表1｜年齢別に見た、暑さに関連する推計死亡数</caption>
-      <thead>
-      <tr class="header">
-      <th scope="col">年齢</th>
-      <th scope="col" style="text-align: right;">暑さに関連する死亡</th>
-      <th scope="col" style="text-align: right;">うち人為的な温暖化に起因する死亡</th>
-      </tr>
-      </thead>
-      <tbody>
-      <tr class="odd">
-      <td>20〜44歳</td>
-      <td style="text-align: right;">12,116人</td>
-      <td style="text-align: right;">4,321人</td>
-      </tr>
-      <tr class="even">
-      <td>45〜64歳</td>
-      <td style="text-align: right;">58,970人</td>
-      <td style="text-align: right;">28,056人</td>
-      </tr>
-      <tr class="odd">
-      <td>65〜74歳</td>
-      <td style="text-align: right;">68,881人</td>
-      <td style="text-align: right;">36,607人</td>
-      </tr>
-      <tr class="even">
-      <td>75〜84歳</td>
-      <td style="text-align: right;">123,455人</td>
-      <td style="text-align: right;">68,562人</td>
-      </tr>
-      <tr class="odd">
-      <td>85歳以上</td>
-      <td style="text-align: right;">165,992人</td>
-      <td style="text-align: right;">95,583人</td>
-      </tr>
-      <tr class="even">
-      <td>全体</td>
-      <td style="text-align: right;">430,365人</td>
-      <td style="text-align: right;">233,626人</td>
-      </tr>
-      </tbody>
-      </table>
-      <p class="table-source" id="table-source"><small>文献<sup><a href="#ref-1" aria-label="参考文献1">1</a></sup>、p. 1568、Table 1より。2000〜2025年の夏の推計中央値。全体と各年齢層はそれぞれ中央値を示すため、足し算は一致しない。</small></p>
-      <p>地域差もあった。人口の年齢構成を揃えて比べても、暑さに関連する死亡率の推計値は欧州の南部・南東部で高い傾向があった。一方で、暑さによる死亡のうち温暖化が占める<strong>割合</strong>と、住民あたりの死亡の<strong>多さ</strong>は別の指標だ。たとえば、対象となったアイルランドの都市では、温暖化に起因する割合の推計値は高かったが、不確かさも大きかった。住民あたりの死亡率の推計値は、対象となったクロアチアの都市より低かった。これらは調査対象の都市についての比較で、国全体の順位を示すものではない。<sup><a href="#ref-1" aria-label="参考文献1">1</a></sup></p>
-      <h2 id="都市の平均では見えない格差">都市の平均では見えない格差</h2>
-      <p>研究で使ったのは、都市ごとに平均した屋外の日平均気温だ。同じ都市でも、緑の多さ、住まいの造り、冷房の利用しやすさなどによって、実際に経験する暑さは変わる。著者らは、今回の分析ではこうした市内の違いや、所得などの社会経済的な条件による差を捉えられないと明記している。また、暑さと死亡の関係は期間を通して一定と仮定しているため、住宅や保健対策の変化に伴って、人々の暑さへの弱さがどう変わったかまでは追えない。<sup><a href="#ref-1" aria-label="参考文献1">1</a></sup></p>
-      <h2 id="暑さから逃れられる場所は誰に届くか">暑さから逃れられる場所は、誰に届くか</h2>
-      <p>公衆衛生の対策を考えるとき、都市全体で暑さの負担が大きくなっているという推計は出発点になる。そこからもう一歩、暑い夜に室温が下がらない家で暮らす人や、涼しい場所まで自力で移動しづらい人が、どこにいるのかを知りたい。都市の平均に加えて、住まいや移動の条件を地域で確かめると、対策が届きにくい場所が見えてくるかもしれない。</p>
+      <div class="reading-mode" role="group" aria-label="記事の読み方" hidden>
+        <button type="button" aria-controls="plain-reading" aria-pressed="true">読みもの</button>
+        <button type="button" aria-controls="detailed-reading" aria-pressed="false">詳しく</button>
+      </div>
+      <section class="article-body" id="plain-reading" aria-label="読みもの">
+        <p>暑さで亡くなる人が増えているとき、そのうちどれだけが、人間の活動による温暖化で増えたと考えられるのだろう。Barnesらは、欧州30か国の854都市を対象に、2000年から2025年までの夏（6〜8月）について、この問いを調べた。<sup><a href="#ref-1" aria-label="参考文献1">1</a></sup></p>
+        <h2 id="同じ夏を二つの気温で比べる">同じ夏を、二つの気温で比べる</h2>
+        <p>研究チームは、実際の気候を再現した日ごとの気温と、人間の活動による温暖化がなかった場合の気温を用意した。後者は、気候モデルなどを使って、人為的な温暖化の分を差し引いた仮想の気温だ。都市と年齢層ごとに、過去のデータから求めた気温と死亡の関係をそれぞれに当てはめ、二つの条件で暑さに関連する死亡がどれだけ見込まれるかを比べた。その差が、温暖化によって増えたと推計される人数になる。<sup><a href="#ref-1" aria-label="参考文献1">1</a></sup></p>
+        <p>26年間に対象都市で暑さに関連して亡くなったと推計されたのは約43万人。そのうち約23万人、割合にして55％が人為的な温暖化に起因すると推計された。この割合は2000年の39％から2025年には68％に上昇した。研究が数えているのは、気温と死亡の関係から見積もった集団全体への影響だ。一人ひとりの死因を判定した数字とは意味が異なる。<sup><a href="#ref-1" aria-label="参考文献1">1</a></sup></p>
+        <figure class="article-figure">
+          <img src="assets/barnes-2026-fig-3c.png" width="705" height="660" alt="2000年から2025年にかけて、年ごとの変動を伴いながら、割合の推計中央値が39％から68％に上昇した。">
+          <figcaption>
+            <strong>図1｜暑さに関連する推計死亡のうち、人為的な温暖化に起因する割合</strong>
+            <span>赤い線はその年の推計の中央値、薄い帯は95％の不確かさの範囲。縦軸の0.6は60％を表す。</span>
+            <small>文献<sup><a href="#ref-1" aria-label="参考文献1">1</a></sup>、p. 1571、Fig. 3c。Barnesらの原図のパネルcを切り出して掲載。<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>。</small>
+          </figcaption>
+        </figure>
+        <p>年間の推計死亡数が最も多かったのは2022年、次いで2003年だった。2003年のように死亡数の多い夏が、近年はより頻繁に現れている。年ごとの死者数にはばらつきがある一方、温暖化に起因すると推計された割合は、期間を通じて上昇した。<sup><a href="#ref-1" aria-label="参考文献1">1</a></sup></p>
+        <p>55％は推計値の中央値だ。論文が示した95％の経験的な不確かさの区間は44〜63％で、半分を下回る値も含まれる。人口や死亡率を年ごとに変えて計算し直しても、温暖化に起因する割合は大きく変わらなかった。一方、近年の死亡数そのものは、主な分析が少なめに見積もっている可能性がある。論文の区間には、人口データや都市の境界の定め方など、すべての不確かさが織り込まれているわけではない。<sup><a href="#ref-1" aria-label="参考文献1">1</a></sup></p>
+        <h2 id="負担には年齢と地域で差がある">負担には、年齢と地域で差がある</h2>
+        <p>推計された死亡は高齢層に集中した。85歳以上で暑さに関連する死亡は約16万6千人で、そのうち約9万6千人が人為的な温暖化に起因すると推計された。著者らは、その背景として、もともとの死亡率の高さ、持病の多さ、体温調節機能の低下などが重なる可能性を挙げている。<sup><a href="#ref-1" aria-label="参考文献1">1</a></sup></p>
+        <table aria-describedby="table-source">
+        <caption>表1｜年齢別に見た、暑さに関連する推計死亡数</caption>
+        <thead>
+        <tr class="header">
+        <th scope="col">年齢</th>
+        <th scope="col" style="text-align: right;">暑さに関連する死亡</th>
+        <th scope="col" style="text-align: right;">うち人為的な温暖化に起因する死亡</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr class="odd">
+        <td>20〜44歳</td>
+        <td style="text-align: right;">12,116人</td>
+        <td style="text-align: right;">4,321人</td>
+        </tr>
+        <tr class="even">
+        <td>45〜64歳</td>
+        <td style="text-align: right;">58,970人</td>
+        <td style="text-align: right;">28,056人</td>
+        </tr>
+        <tr class="odd">
+        <td>65〜74歳</td>
+        <td style="text-align: right;">68,881人</td>
+        <td style="text-align: right;">36,607人</td>
+        </tr>
+        <tr class="even">
+        <td>75〜84歳</td>
+        <td style="text-align: right;">123,455人</td>
+        <td style="text-align: right;">68,562人</td>
+        </tr>
+        <tr class="odd">
+        <td>85歳以上</td>
+        <td style="text-align: right;">165,992人</td>
+        <td style="text-align: right;">95,583人</td>
+        </tr>
+        <tr class="even">
+        <td>全体</td>
+        <td style="text-align: right;">430,365人</td>
+        <td style="text-align: right;">233,626人</td>
+        </tr>
+        </tbody>
+        </table>
+        <p class="table-source" id="table-source"><small>文献<sup><a href="#ref-1" aria-label="参考文献1">1</a></sup>、p. 1568、Table 1より。2000〜2025年の夏の推計中央値。全体と各年齢層はそれぞれ中央値を示すため、足し算は一致しない。</small></p>
+        <p>地域差もあった。人口の年齢構成を揃えて比べても、暑さに関連する死亡率の推計値は欧州の南部・南東部で高い傾向があった。一方で、暑さによる死亡のうち温暖化が占める<strong>割合</strong>と、住民あたりの死亡の<strong>多さ</strong>は別の指標だ。たとえば、対象となったアイルランドの都市では、温暖化に起因する割合の推計値は高かったが、不確かさも大きかった。住民あたりの死亡率の推計値は、対象となったクロアチアの都市より低かった。これらは調査対象の都市についての比較で、国全体の順位を示すものではない。<sup><a href="#ref-1" aria-label="参考文献1">1</a></sup></p>
+        <h2 id="都市の平均では見えない格差">都市の平均では見えない格差</h2>
+        <p>研究で使ったのは、都市ごとに平均した屋外の日平均気温だ。同じ都市でも、緑の多さ、住まいの造り、冷房の利用しやすさなどによって、実際に経験する暑さは変わる。著者らは、今回の分析ではこうした市内の違いや、所得などの社会経済的な条件による差を捉えられないと明記している。また、暑さと死亡の関係は期間を通して一定と仮定しているため、住宅や保健対策の変化に伴って、人々の暑さへの弱さがどう変わったかまでは追えない。<sup><a href="#ref-1" aria-label="参考文献1">1</a></sup></p>
+        <h2 id="暑さから逃れられる場所は誰に届くか">暑さから逃れられる場所は、誰に届くか</h2>
+        <p>公衆衛生の対策を考えるとき、都市全体で暑さの負担が大きくなっているという推計は出発点になる。そこからもう一歩、暑い夜に室温が下がらない家で暮らす人や、涼しい場所まで自力で移動しづらい人が、どこにいるのかを知りたい。都市の平均に加えて、住まいや移動の条件を地域で確かめると、対策が届きにくい場所が見えてくるかもしれない。</p>
+      </section>
+      <section class="article-body" id="detailed-reading" aria-label="詳しく">
+        <h2 id="研究の概要">研究の概要</h2>
+        <p><strong>原題</strong>　<em>Heat-related urban mortality attributable to human-induced climate change in Europe from 2000 to 2025</em><br />
+        <strong>著者・所属</strong>　Clair Barnesら。インペリアル・カレッジ・ロンドン、ロンドン大学衛生熱帯医学大学院、コペンハーゲン大学、ベルン大学などの共同研究。<br />
+        <strong>掲載誌</strong>　<em>Nature Health</em>、2026年10月14日オンライン公開。<sup><a href="#ref-1" aria-label="参考文献1">1</a></sup></p>
+        <h2 id="背景と研究の問い">背景と研究の問い</h2>
+        <p>2003年の欧州熱波のように、特定の夏について、暑さに関連する死亡のどの程度が温暖化によるものかを調べた研究はすでにあった。著者らが参照した長期の国際研究では、1991〜2018年の暖かい季節における暑さ関連死亡の約37％が、人為的な気候変動に帰属すると推計された。対象地域や時期、分析の条件が異なるため、今回の55％と単純に引き算して「18ポイント悪化した」とは読めない（pp. 1567–1568, 1573）。<sup><a href="#ref-1" aria-label="参考文献1">1</a></sup></p>
+        <p>Barnesらの問いは、同じ分析の枠組みを長期間に用いたとき、都市の暑さによる死亡に対する温暖化の寄与がどう変わったか、というものだ。単年の熱波では、その夏の気象条件が結果を大きく左右する。26年分の夏を並べることで、個々の年の振れを残しながら、どの方向に変わったか、年齢や地域によってどう違うかを調べた（pp. 1567–1569）。<sup><a href="#ref-1" aria-label="参考文献1">1</a></sup></p>
+        <h2 id="方法">方法</h2>
+        <h3 id="どの都市年齢層を調べたか">どの都市・年齢層を調べたか</h3>
+        <p>対象は欧州30か国の854都市で、合計人口は約1億5,850万人。期間は2000〜2025年の各年6〜8月で、年齢層は20〜44歳、45〜64歳、65〜74歳、75〜84歳、85歳以上の五つ。各都市・年齢層について、日平均気温と死亡リスクの関係を示す曲線を既存研究から得た。もとの曲線推計は、日別死亡データがある232都市を出発点としており、854都市の全てで独立に同じ量の死亡データを観測したという意味ではない（pp. 1568, 1570, 1575）。<sup><a href="#ref-1" aria-label="参考文献1">1</a></sup></p>
+        <h3 id="温暖化がなかった場合をどう作ったか">温暖化がなかった場合をどう作ったか</h3>
+        <ol type="1">
+        <li><strong>実際の気候に対応する気温。</strong> 観測と気象モデルを統合したERA5-Landから、都市ごとの日平均気温を得た。</li>
+        <li><strong>人為的な温暖化がない場合の気温。</strong> 観測データと気候モデルを使い、地球全体の温暖化が各都市・各月の気温をどれほど押し上げたかを推定した。その上昇分を、実際の気候に対応する日々の気温から差し引いた。</li>
+        <li><strong>死亡への換算。</strong> 同じ都市・年齢層の気温と死亡の関係を、二つの気温系列にそれぞれ当てはめた。死亡リスクが最も低いとモデルが推計する気温を上回った日について、暑さに関連する死亡を見積もった。二つの条件の推計の差を、人為的な温暖化に起因する人数とした（pp. 1574–1575）。<sup><a href="#ref-1" aria-label="参考文献1">1</a></sup></li>
+        </ol>
+        <p>主分析では、人口、基礎となる死亡率、気温と死亡の関係を期間中一定に置いた。たとえば、同じ都市で高齢者の人口が増えた影響と、夏の気温が上がった影響は、現実には同時に表れる。この設計は、人口などを揃えた条件で気温の違いが生む差を見るためのものだ。人口と死亡率を年ごとに変えた分析も、結果が前提にどの程度依存するかを調べるために行った（pp. 1569, 1571–1573）。<sup><a href="#ref-1" aria-label="参考文献1">1</a></sup></p>
+        <h2 id="結果">結果</h2>
+        <h3 id="全体の推計と年による違い">全体の推計と、年による違い</h3>
+        <p>26年間の暑さ関連死亡は430,365人、そのうち人為的な温暖化に起因すると推計されたのは233,626人だった。後者の95％の経験的な不確かさの区間は184,565〜274,584人。割合の中央値は55％で、区間は44〜63％だった。区間の下端は半分を下回るため、「半分を超えた」は中央値についての説明になる（p. 1568、Table 1）。<sup><a href="#ref-1" aria-label="参考文献1">1</a></sup></p>
+        <table aria-describedby="detail-table-source">
+        <caption>表1｜四つの夏を比べたときの死亡数と割合</caption>
+        <thead>
+        <tr class="header">
+        <th scope="col">年</th>
+        <th scope="col" style="text-align: right;">暑さ関連死亡の推計</th>
+        <th scope="col" style="text-align: right;">温暖化に起因する推計</th>
+        <th scope="col" style="text-align: right;">起因割合</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr class="odd">
+        <td>2000</td>
+        <td style="text-align: right;">9,720人</td>
+        <td style="text-align: right;">3,798人</td>
+        <td style="text-align: right;">39％</td>
+        </tr>
+        <tr class="even">
+        <td>2003</td>
+        <td style="text-align: right;">28,462人</td>
+        <td style="text-align: right;">11,867人</td>
+        <td style="text-align: right;">42％</td>
+        </tr>
+        <tr class="odd">
+        <td>2022</td>
+        <td style="text-align: right;">29,480人</td>
+        <td style="text-align: right;">17,215人</td>
+        <td style="text-align: right;">59％</td>
+        </tr>
+        <tr class="even">
+        <td>2025</td>
+        <td style="text-align: right;">24,572人</td>
+        <td style="text-align: right;">16,768人</td>
+        <td style="text-align: right;">68％</td>
+        </tr>
+        </tbody>
+        </table>
+        <p class="table-source" id="detail-table-source"><small>文献<sup><a href="#ref-1" aria-label="参考文献1">1</a></sup>、Extended Data Table 1（PDFの12ページ）をもとに作成。各欄は別々に算出した中央値。</small></p>
+        <p>2025年は2003年より暑さ関連死亡の推計数が少ない一方、温暖化に起因すると推計された<strong>人数も割合も</strong>大きかった。もともとの気象条件による暑さの負担と、人為的な温暖化がさらに加わった負担を区別すると、この組み合わせは理解しやすい。また、一年ごとの死亡数は上がったり下がったりするため、2000年と2025年を比べて増えたことは、毎年増え続けたことを意味しない（pp. 1570–1572、Fig. 3、Extended Data Table 1）。<sup><a href="#ref-1" aria-label="参考文献1">1</a></sup></p>
+        <figure class="article-figure">
+          <img src="assets/barnes-2026-fig-3c.png" width="705" height="660" alt="2000年から2025年にかけて、年ごとの変動を伴いながら、割合の推計中央値が39％から68％に上昇した。">
+          <figcaption>
+            <strong>図1｜暑さに関連する推計死亡のうち、人為的な温暖化に起因する割合</strong>
+            <span>赤い線はその年の推計の中央値、薄い帯は95％の不確かさの範囲。縦軸の0.6は60％を表す。</span>
+            <small>文献<sup><a href="#ref-1" aria-label="参考文献1">1</a></sup>、p. 1571、Fig. 3c。Barnesらの原図のパネルcを切り出して掲載。<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>。</small>
+          </figcaption>
+        </figure>
+
+        <h3 id="年齢と地域で負担はどう違ったか">年齢と地域で、負担はどう違ったか</h3>
+        <p>85歳以上では暑さ関連死亡が165,992人、そのうち温暖化に起因すると推計されたのが95,583人。起因割合の中央値は58％だった。20〜44歳の起因割合の中央値は36％で、人数も4,321人と少なかった。各年齢層の人口規模や基礎死亡率も異なるので、人数から個人のリスクの倍率を読み取ることはできない。著者らは、高齢層での負担の背景として基礎死亡率、慢性疾患の多さ、体温調節機能などを挙げている（pp. 1568, 1573）。<sup><a href="#ref-1" aria-label="参考文献1">1</a></sup></p>
+        <p>年齢構成を揃えた人口100万人あたりの年平均の暑さ関連死亡は、対象となった南部・南東部の都市で高い傾向があった。国ごとに対象都市をまとめた推計値は、クロアチアが327人、マルタが226人、ルーマニアが223人。一方、起因割合が高かったアイルランドの対象都市では、年齢を揃えた人口あたりの暑さ関連死亡は相対的に少なかった。「住民あたりで負担が大きい」と「その負担の中で温暖化の占める割合が大きい」は、それぞれ異なる情報を伝えている（p. 1570、Table 2）。<sup><a href="#ref-1" aria-label="参考文献1">1</a></sup></p>
+        <h2 id="考察と限界">考察と限界</h2>
+        <h3 id="推計の幅に入っている不確かさ">推計の幅に入っている不確かさ</h3>
+        <p>研究チームは、人為的な温暖化の推計と、気温と死亡との関係の推計をそれぞれ変動させ、組み合わせて計算を繰り返した。得られた値の中央値と2.5〜97.5パーセンタイルを報告している。ここに含まれるのは主にこの二つの推計の不確かさで、人口データ、基礎死亡率、都市の境界や気候モデルの構造などに由来する不確かさが全て入っているわけではない（pp. 1573, 1575）。<sup><a href="#ref-1" aria-label="参考文献1">1</a></sup></p>
+        <h3 id="人口変化や暑さへの適応はどこまで捉えたか">人口変化や暑さへの適応はどこまで捉えたか</h3>
+        <p>人口と死亡率を年ごとに変えた分析でも、温暖化に起因する割合は主分析とおおむね一致した。一方、推計死亡数では、年ごとに変化を反映させると2025年と2003年が近づいた。著者らは、主分析が近年の死亡数を少なめに見積もった可能性を指摘する。気温と死亡の関係を一定としたため、冷房や住宅整備、保健施策の普及によって、同じ気温でも死亡リスクが変化した可能性は直接評価していない（pp. 1571–1574）。<sup><a href="#ref-1" aria-label="参考文献1">1</a></sup></p>
+        <h3 id="既存の熱波研究とどこが違うか">既存の熱波研究とどこが違うか</h3>
+        <p>2003年を扱った先行研究について、著者らはロンドンとパリの推計が自分たちの結果とは異なったと報告している。先行研究は、都市ごとに設定した体感温度の基準を超えた日を対象にした。今回の分析では、死亡リスクが最も低いと推計される気温より上であれば、極端な熱波の日に限らず、夏の比較的暖かい日にも暑さの負担を見込む。数字を比較するときは、気温の指標と、どの日を「暑さ」の集計に入れたかを確認する必要がある（p. 1573）。<sup><a href="#ref-1" aria-label="参考文献1">1</a></sup></p>
+        <h3 id="都市内の不平等はどこから見えるか">都市内の不平等はどこから見えるか</h3>
+        <p>気温は約11 kmの格子から都市の平均を算出した。市内の緑地やヒートアイランド、住まいの断熱、冷房へのアクセス、所得などによって異なるばく露は分析に反映されていない。日平均気温だけでは、夜に気温が下がらないことや湿度の影響も個別には評価できない。また、都市の結果を農村部も含む国全体にそのまま広げて読むことには限界がある。地域間・年齢層間の差は示されたが、同じ都市の中で負担が誰に偏るかは、より細かいデータを使う次の問いになる（pp. 1573–1574）。<sup><a href="#ref-1" aria-label="参考文献1">1</a></sup></p>
+        <h2 id="結論と公衆衛生への接続">結論と公衆衛生への接続</h2>
+        <p>この論文が示したのは、欧州854都市の夏において、人為的な温暖化が暑さ関連死亡を増やしたとする推計と、その寄与が長い期間で大きくなったことだ。温室効果ガスの削減は暑さをさらに押し上げる要因に対応する。暑さ対策は、すでに生活の場にあるリスクを減らす。どちらも研究の結論が扱う別々の課題になる（p. 1574）。<sup><a href="#ref-1" aria-label="参考文献1">1</a></sup></p>
+        <p>地域で対策を考えるなら、気温や高齢者の割合に加え、夜も室温が下がりにくい住まいや、暑い日に自力で涼しい場所へ移動しづらい人がどこにいるかを確かめたい。同じ都市に暮らす人の中で、誰が既存の対策を利用できるかという問いが、都市平均から暮らしの現場へ移る手がかりになる。</p>
+      </section>
+      <div class="article-body article-references">
       <h2 id="参考文献">参考文献</h2>
       <ol type="1">
       <li id="ref-1">Barnes, C. et al. Heat-related urban mortality attributable to human-induced climate change in Europe from 2000 to 2025. <em>Nat. Health</em> <strong>1</strong>, 1567–1577 (2026). <a href="https://doi.org/10.1038/s44360-026-00209-8">https://doi.org/10.1038/s44360-026-00209-8</a></li>
@@ -212,5 +330,24 @@
       </div>
     </article>
   </main>
+  <script>
+    const readingMode = document.querySelector('.reading-mode');
+    const modeButtons = Array.from(readingMode.querySelectorAll('button'));
+    const readingPanels = modeButtons.map(button => document.getElementById(button.getAttribute('aria-controls')));
+
+    function showReadingMode(selectedMode) {
+      modeButtons.forEach((button, index) => {
+        const selected = index === selectedMode;
+        button.setAttribute('aria-pressed', String(selected));
+        readingPanels[index].hidden = !selected;
+      });
+    }
+
+    modeButtons.forEach((button, index) => {
+      button.addEventListener('click', () => showReadingMode(index));
+    });
+    showReadingMode(0);
+    readingMode.hidden = false;
+  </script>
 </body>
 </html>
